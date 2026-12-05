@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.postgres.type:bigint:
+      groupId: "ru.volnenko.archapi.database.postgres.type"
+      artifactId: "bigint"
+      name: "bigint"
+      url: "bigint"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "bigint"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []
