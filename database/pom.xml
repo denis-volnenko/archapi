@@ -10,6 +10,8 @@
     <packaging>pom</packaging>
 
     <modules>
+        <module>mysql</module>
+        <module>postgres</module>
     </modules>
 
 </project>
