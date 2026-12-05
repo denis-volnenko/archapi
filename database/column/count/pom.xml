@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>count</name>  
-    <description>count</description>  
+    <description>количество</description>  
     <url>count</url>  
     <developers> 
         <developer> 

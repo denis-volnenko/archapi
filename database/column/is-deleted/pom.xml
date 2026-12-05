@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>is_deleted</name>  
-    <description>is_deleted</description>  
+    <description>удалён</description>  
     <url>is_deleted</url>  
     <developers> 
         <developer> 

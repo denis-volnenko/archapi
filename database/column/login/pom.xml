@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>login</name>  
-    <description>login</description>  
+    <description>логин</description>  
     <url>login</url>  
     <developers> 
         <developer> 

@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>data</name>  
-    <description>data</description>  
+    <description>данные</description>  
     <url>data</url>  
     <developers> 
         <developer> 

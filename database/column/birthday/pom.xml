@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>birthday</name>  
-    <description>birthday</description>  
+    <description>dата рождения</description>  
     <url>birthday</url>  
     <developers> 
         <developer> 

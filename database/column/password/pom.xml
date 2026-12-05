@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>password</name>  
-    <description>password</description>  
+    <description>пароль</description>  
     <url>password</url>  
     <developers> 
         <developer> 

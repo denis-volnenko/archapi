@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>gender</name>  
-    <description>gender</description>  
+    <description>пол</description>  
     <url>gender</url>  
     <developers> 
         <developer> 

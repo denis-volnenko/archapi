@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>postcode</name>  
-    <description>postcode</description>  
+    <description>почтовый индекс</description>  
     <url>postcode</url>  
     <developers> 
         <developer> 

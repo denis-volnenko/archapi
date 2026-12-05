@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>locked</name>  
-    <description>locked</description>  
+    <description>заблокирован</description>  
     <url>locked</url>  
     <developers> 
         <developer> 

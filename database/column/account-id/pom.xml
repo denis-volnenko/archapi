@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>account-id</name>  
-    <description>account-id</description>  
+    <description>идентификатор аккаунта</description>  
     <url>account-id</url>  
     <developers> 
         <developer> 

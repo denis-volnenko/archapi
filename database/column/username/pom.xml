@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
     <name>username</name>  
-    <description>username</description>  
+    <description>имя пользователя</description>  
     <url>username</url>  
     <developers> 
         <developer> 
