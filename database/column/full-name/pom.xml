@@ -7,9 +7,9 @@
     <artifactId>full-name</artifactId>
     <version>1.0.0</version>
     <packaging>Type</packaging>
-    <name>full-name</name>
+    <name>full_name</name>
     <description>полное имя</description>
-    <url>full-name</url>
+    <url>full_name</url>
     <developers>
         <developer>
             <id>volnenko</id>
