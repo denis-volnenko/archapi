@@ -18,6 +18,7 @@
         <module>birthday</module>  
         <module>count</module>  
         <module>created</module>  
+        <module>date</module>  
         <module>data</module>  
         <module>day</module>  
         <module>description</module>  
@@ -52,10 +53,10 @@
         <module>user-id</module>  
         <module>username</module>  
         <module>version</module>  
-        <module>year</module>  
         <module>tag</module>  
+        <module>full-name</module>  
+        <module>year</module>  
         <module>size</module> 
-            <module>full-name</module>
     </modules>  
     <build> 
         <plugins> 
