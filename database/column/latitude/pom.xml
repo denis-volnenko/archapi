@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>latitude</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>latitude</name>
     <description>shirota</description>
     <url>latitude</url>

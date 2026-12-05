@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>house</artifactId>  
     <version>1.0.0</version>  
-    <packaging>jar</packaging>  
+    <packaging>Column</packaging>  
     <name>house</name>  
     <description>dом</description>  
     <url>house</url>  

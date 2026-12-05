@@ -14,6 +14,7 @@
 - Модули в файле pom.xml должны быть отсортированы по алфавиту.
 
 ## Бэклог
+- [ ] **TASK-29: Создать модуль system аналогично другим модулям**
 
 ## В работе
 
@@ -46,7 +47,6 @@
 - [x] **TASK-26: Создать модуль rate аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-27: Создать модуль money аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-28: Создать модуль domain аналогично другим модулям** – module added, pom updated, description corrected
-- [x] **TASK-29: Создать модуль system аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-30: Создать модуль owner аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-31: Создать модуль owner-id аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-32: Создать модуль role аналогично другим модулям** – module added, pom updated, description corrected

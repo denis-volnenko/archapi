@@ -6,7 +6,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>short-name</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>short_name</name>
     <description>короткое имя</description>
     <url>short_name</url>

@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>menu</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>menu</name>
     <description>меню</description>
     <url>menu</url>

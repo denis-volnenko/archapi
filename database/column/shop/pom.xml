@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>shop</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>shop</name>
     <description>магазин</description>
     <url>shop</url>

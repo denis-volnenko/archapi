@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>weight</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>weight</name>
     <description>вес</description>
     <url>weight</url>

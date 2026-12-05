@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>
     <artifactId>week</artifactId>
     <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <packaging>Column</packaging>
     <name>week</name>
     <description>неделя</description>
     <url>week</url>
