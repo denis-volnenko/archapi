@@ -1,9 +1,9 @@
 ---
 components:
   types:
-    ru.volnenko.archapi.database.type:integer:
+    ru.volnenko.archapi.database.type:long:
       groupId: "ru.volnenko.archapi.database.type"
-      artifactId: "integer"
+      artifactId: "long"
       name: null
       url: null
       version: "1.0.0"

@@ -20,6 +20,7 @@
         <module>integer</module>
         <module>json</module>
         <module>jsonb</module>
+        <module>long</module>
         <module>text</module>
         <module>uuid</module>
         <module>xml</module>
