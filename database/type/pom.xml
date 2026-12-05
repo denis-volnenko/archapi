@@ -16,6 +16,7 @@
     </developers>
     <modules>
         <module>boolean</module>
+        <module>date</module>
         <module>float</module>
         <module>integer</module>
         <module>json</module>

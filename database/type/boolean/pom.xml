@@ -7,6 +7,12 @@
     <artifactId>boolean</artifactId>
     <version>1.0.0</version>
     <packaging>Type</packaging>
+    <name>boolean</name>
+    <url>boolean</url>
+    <description>boolean</description>
+    <properties>
+        <archapi.version>1.0.0</archapi.version>
+    </properties>
     <developers>
         <developer>
             <id>volnenko</id>

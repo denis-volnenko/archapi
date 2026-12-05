@@ -4,10 +4,11 @@ components:
     ru.volnenko.archapi.database.type:boolean:
       groupId: "ru.volnenko.archapi.database.type"
       artifactId: "boolean"
-      name: null
-      url: null
+      name: "boolean"
+      url: "boolean"
       version: "1.0.0"
       packaging: "Type"
-      description: null
-      properties: {}
+      description: "boolean"
+      properties:
+        archapi.version: "1.0.0"
       dependencies: []
