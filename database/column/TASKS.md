@@ -12,7 +12,6 @@
 
 ## В работе
 
-- [ ] **TASK-01: Создать модуль state аналогично другим модулям**
-- Скопировать файлы git-pull-push.sh и mvn-clean-install.sh
-
 ## Готово
+
+- [x] **TASK-01: Создать модуль state аналогично другим модулям** – создал модуль state, скопированы git-pull-push.sh и mvn-clean-install.sh
