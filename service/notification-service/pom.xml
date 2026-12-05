@@ -11,6 +11,14 @@
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>
+    <developers>
+        <developer>
+            <id>volnenko</id>
+            <email>denis@volnenko.ru</email>
+            <name>Denis Volnenko</name>
+        </developer>
+    </developers>
+
     <build>
         <plugins>
             <plugin>
