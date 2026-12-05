@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>address</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>address</name>  
-    <description>adрес</description>  
+    <description>адрес</description>  
     <url>address</url>  
     <developers> 
         <developer> 

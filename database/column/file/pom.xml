@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>file</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>file</name>  
-    <description>fайл</description>  
+    <description>файл</description>  
     <url>file</url>  
     <developers> 
         <developer> 

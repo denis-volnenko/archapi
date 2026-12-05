@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>username</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>username</name>  
     <description>имя пользователя</description>  
     <url>username</url>  

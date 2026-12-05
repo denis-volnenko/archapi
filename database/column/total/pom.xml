@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>total</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>total</name>  
     <description>сумма</description>  
     <url>total</url>  

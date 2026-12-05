@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>hour</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>hour</name>  
-    <description>chас</description>  
+    <description>час</description>  
     <url>hour</url>  
     <developers> 
         <developer> 

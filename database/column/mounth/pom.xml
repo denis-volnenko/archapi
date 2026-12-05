@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>mounth</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>mounth</name>  
-    <description>meсяц</description>  
+    <description>месяц</description>  
     <url>mounth</url>  
     <developers> 
         <developer> 

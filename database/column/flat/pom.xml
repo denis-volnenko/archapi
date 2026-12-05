@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>flat</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>flat</name>  
-    <description>kвартира</description>  
+    <description>квартира</description>  
     <url>flat</url>  
     <developers> 
         <developer> 

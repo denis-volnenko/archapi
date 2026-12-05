@@ -4,9 +4,9 @@
     <groupId>ru.volnenko.archapi.database.column</groupId>  
     <artifactId>minute</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>  
+    <packaging>jar</packaging>  
     <name>minute</name>  
-    <description>mинута</description>  
+    <description>минута</description>  
     <url>minute</url>  
     <developers> 
         <developer> 
