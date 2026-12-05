@@ -7,4 +7,11 @@
     <artifactId>float</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
+    <developers>
+        <developer>
+            <id>volnenko</id>
+            <email>denis@volnenko.ru</email>
+            <name>Denis Volnenko</name>
+        </developer>
+    </developers>
 </project>
