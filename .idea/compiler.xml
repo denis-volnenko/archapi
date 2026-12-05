@@ -6,6 +6,19 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="date" />
+        <module name="bigserial" />
+        <module name="varchar" />
+        <module name="integer" />
+        <module name="uuid (1) (ru.volnenko.archapi.database.postgres.type)" />
+        <module name="float" />
+        <module name="uuid" />
+        <module name="long" />
+        <module name="xml (1) (ru.volnenko.archapi.database.postgres.type)" />
+        <module name="jsonb" />
+        <module name="boolean" />
+        <module name="json" />
+        <module name="text" />
         <module name="bigint" />
       </profile>
     </annotationProcessing>
