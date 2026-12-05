@@ -5,9 +5,9 @@
     <artifactId>account-id</artifactId>  
     <version>1.0.0</version>  
     <packaging>Type</packaging>  
-    <name>account-id</name>  
+    <name>account_id</name>
     <description>идентификатор аккаунта</description>  
-    <url>account-id</url>  
+    <url>account_id</url>
     <developers> 
         <developer> 
             <id>volnenko</id>  

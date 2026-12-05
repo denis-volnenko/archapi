@@ -8,7 +8,7 @@ components:
       url: "account-id"
       version: "1.0.0"
       packaging: "Type"
-      description: "account-id"
+      description: "идентификатор аккаунта"
       properties:
         archapi.version: "1.0.0"
       dependencies: []
