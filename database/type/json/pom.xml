@@ -6,7 +6,7 @@
     <groupId>ru.volnenko.archapi.database.type</groupId>
     <artifactId>json</artifactId>
     <version>1.0.0</version>
-    <packaging>pom</packaging>
+    <packaging>Type</packaging>
     <developers>
         <developer>
             <id>volnenko</id>

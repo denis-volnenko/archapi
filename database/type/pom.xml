@@ -23,5 +23,6 @@
         <module>text</module>
         <module>uuid</module>
         <module>xml</module>
+        <module>varchar</module>
     </modules>
 </project>

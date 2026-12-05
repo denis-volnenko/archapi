@@ -1,0 +1,13 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.type:float:
+      groupId: "ru.volnenko.archapi.database.type"
+      artifactId: "float"
+      name: null
+      url: null
+      version: "1.0.0"
+      packaging: "Type"
+      description: null
+      properties: {}
+      dependencies: []
