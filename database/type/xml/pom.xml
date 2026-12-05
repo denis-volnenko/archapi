@@ -7,6 +7,9 @@
     <artifactId>xml</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
+    <properties>
+        <archapi.version>1.0.0</archapi.version>
+    </properties>
     <developers>
         <developer>
             <id>volnenko</id>

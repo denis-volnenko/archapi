@@ -7,6 +7,9 @@
     <artifactId>float</artifactId>
     <version>1.0.0</version>
     <packaging>Type</packaging>
+    <properties>
+        <archapi.version>1.0.0</archapi.version>
+    </properties>
     <developers>
         <developer>
             <id>volnenko</id>
