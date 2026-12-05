@@ -9,5 +9,6 @@ components:
       version: "1.0.0"
       packaging: "Type"
       description: null
-      properties: {}
+      properties:
+        archapi.version: "1.0.0"
       dependencies: []
