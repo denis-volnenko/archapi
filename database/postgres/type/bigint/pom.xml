@@ -4,20 +4,20 @@
     <groupId>ru.volnenko.archapi.database.postgres.type</groupId>  
     <artifactId>bigint</artifactId>  
     <version>1.0.0</version>  
-    <packaging>Type</packaging>
+    <packaging>Type</packaging>  
     <name>bigint</name>  
     <description>bigint</description>  
     <url>bigint</url>  
+    <developers> 
+        <developer> 
+            <id>volnenko</id>  
+            <name>Denis Volnenko</name>  
+            <email>denis@volnenko.ru</email> 
+        </developer> 
+    </developers>  
     <properties>
         <archapi.version>1.0.0</archapi.version>
-    </properties>
-    <developers>
-        <developer>
-            <id>volnenko</id>
-            <email>denis@volnenko.ru</email>
-            <name>Denis Volnenko</name>
-        </developer>
-    </developers>
+    </properties>  
     <build> 
         <plugins> 
             <plugin> 
@@ -26,7 +26,7 @@
                 <version>1.0.0</version>  
                 <extensions>true</extensions>  
                 <configuration> 
-                    <archapiEnabled>false</archapiEnabled>
+                    <archapiEnabled>false</archapiEnabled> 
                 </configuration> 
             </plugin> 
         </plugins> 
