@@ -53,6 +53,7 @@
         <module>username</module>  
         <module>version</module>  
         <module>year</module> 
+            <module>tag</module>
     </modules>  
     <build> 
         <plugins> 
