@@ -16,5 +16,19 @@
     </developers>
     <modules>
         <module>database</module>
+        <module>service</module>
     </modules>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>ru.volnenko.maven.plugin</groupId>
+                <artifactId>archapi-asciidoc-maven-plugin</artifactId>
+                <version>1.0.0</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <archapiEnabled>false</archapiEnabled>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>

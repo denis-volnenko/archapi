@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:portal-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "portal-service"
+      name: "portal-service"
+      url: "portal-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "portal-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

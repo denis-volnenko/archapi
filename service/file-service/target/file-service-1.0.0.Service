@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:file-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "file-service"
+      name: "file-service"
+      url: "file-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "file-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

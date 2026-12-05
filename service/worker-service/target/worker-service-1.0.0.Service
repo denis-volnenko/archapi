@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:worker-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "worker-service"
+      name: "worker-service"
+      url: "worker-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "worker-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

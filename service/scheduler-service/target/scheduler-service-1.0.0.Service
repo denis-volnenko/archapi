@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:scheduler-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "scheduler-service"
+      name: "scheduler-service"
+      url: "scheduler-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "scheduler-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

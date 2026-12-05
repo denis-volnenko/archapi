@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:crud-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "crud-service"
+      name: "crud-service"
+      url: "crud-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "crud-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

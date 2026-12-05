@@ -1,0 +1,14 @@
+---
+components:
+  services:
+    ru.volnenko.archapi.database.column:lms-service:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "lms-service"
+      name: "lms-service"
+      url: "lms-service"
+      version: "1.0.0"
+      packaging: "Service"
+      description: "lms-service"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []
