@@ -53,9 +53,9 @@
         <module>username</module>  
         <module>version</module>  
         <module>year</module>  
-        <module>tag</module> 
-            <module>size</module>
-            <module>short-name</module>
+        <module>tag</module>  
+        <module>size</module> 
+            <module>full-name</module>
     </modules>  
     <build> 
         <plugins> 

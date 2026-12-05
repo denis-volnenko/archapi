@@ -7,9 +7,9 @@
     <artifactId>short-name</artifactId>
     <version>1.0.0</version>
     <packaging>Type</packaging>
-    <name>short-name</name>
+    <name>short_name</name>
     <description>короткое имя</description>
-    <url>short-name</url>
+    <url>short_name</url>
     <developers>
         <developer>
             <id>volnenko</id>
