@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.postgres.type:uuid:
+      groupId: "ru.volnenko.archapi.database.postgres.type"
+      artifactId: "uuid"
+      name: "uuid"
+      url: "uuid"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "uuid"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

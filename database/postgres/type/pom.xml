@@ -15,6 +15,9 @@
         </developer>
     </developers>
     <modules>
-<!--        <module>bigint</module>-->
+        <module>bigint</module>
+        <module>bigserial</module>
+        <module>uuid</module>
+        <module>xml</module>
     </modules>
 </project>

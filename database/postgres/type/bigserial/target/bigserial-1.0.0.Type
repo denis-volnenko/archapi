@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.postgres.type:bigserial:
+      groupId: "ru.volnenko.archapi.database.postgres.type"
+      artifactId: "bigserial"
+      name: "bigserial"
+      url: "bigserial"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "bigserial"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []
