@@ -4,5 +4,4 @@
 
 CLAUDE_CODE_ENABLE_TODO_TOOLS=1
 export CLAUDE_CODE_MAX_CONTEXT_TOKENS=128000
-claude --model gpt-oss:20b --allowedTools TaskCreate --dangerously-skip-permissions --effort max
-# "Выполни задачи из TASKS.md по порядку и отметь выполненные в файле"
+claude --model gpt-oss:20b --allowedTools TaskCreate --dangerously-skip-permissions --effort max "Выполни задачи из TASKS.md по порядку и отметь выполненные в файле"
