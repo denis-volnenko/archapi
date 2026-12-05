@@ -15,9 +15,12 @@
     <modules>
         <module>account-id</module>
         <module>address</module>
+        <module>age</module>
         <module>attribute</module>
         <module>avatar</module>
         <module>birthday</module>
+        <module>browser</module>
+        <module>color</module>
         <module>company</module>
         <module>complete</module>
         <module>cost</module>
@@ -31,7 +34,12 @@
         <module>disabled</module>
         <module>discount</module>
         <module>domain</module>
+        <module>department</module>
+        <module>education</module>
+        <module>event</module>
+        <module>email</module>
         <module>enabled</module>
+        <module>expired</module>
         <module>field</module>
         <module>file</module>
         <module>filename</module>
@@ -40,6 +48,7 @@
         <module>full-name</module>
         <module>gender</module>
         <module>height</module>
+        <module>home-phone</module>
         <module>hour</module>
         <module>house</module>
         <module>id</module>
@@ -48,22 +57,30 @@
         <module>is-deleted</module>
         <module>lastname</module>
         <module>latitude</module>
+        <module>level</module>
         <module>link</module>
         <module>locked</module>
         <module>login</module>
         <module>longitude</module>
         <module>menu</module>
         <module>middlename</module>
+        <module>mobile</module>
         <module>minute</module>
+        <module>model</module>
         <module>money</module>
         <module>mounth</module>
         <module>name</module>
+        <module>network</module>
+        <module>number</module>
         <module>order-id</module>
         <module>organization</module>
         <module>owner</module>
         <module>owner-id</module>
         <module>password</module>
         <module>percent</module>
+        <module>pid</module>
+        <module>pin</module>
+        <module>phone</module>
         <module>picture</module>
         <module>postcode</module>
         <module>price</module>
@@ -71,27 +88,42 @@
         <module>rate</module>
         <module>removed</module>
         <module>role</module>
+        <module>position</module>
+        <module>power</module>
         <module>second</module>
+        <module>school</module>
         <module>shop</module>
         <module>short-name</module>
         <module>size</module>
+        <module>speed</module>
+        <module>stage</module>
         <module>state</module>
         <module>street</module>
+        <module>system</module>
         <module>tag</module>
         <module>text</module>
         <module>title</module>
         <module>total</module>
         <module>type</module>
         <module>updated</module>
+        <module>unit</module>
         <module>url</module>
         <module>user</module>
         <module>user-id</module>
         <module>username</module>
         <module>version</module>
         <module>volume</module>
+        <module>vocabulary</module>
+        <module>web-site</module>
         <module>week</module>
         <module>weight</module>
+        <module>work-phone</module>
+        <module>worker</module>
         <module>year</module>
+        <module>class</module>
+        <module>connection</module>
+        <module>finished</module>
+        <module>started</module>
     </modules>
     <build>
         <plugins>
