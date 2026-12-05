@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:disabled:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "disabled"
+      name: "disabled"
+      url: "disabled"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "disabled"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

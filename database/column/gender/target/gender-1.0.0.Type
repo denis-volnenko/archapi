@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:gender:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "gender"
+      name: "gender"
+      url: "gender"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "gender"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

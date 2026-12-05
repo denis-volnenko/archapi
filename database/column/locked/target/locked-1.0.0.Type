@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:locked:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "locked"
+      name: "locked"
+      url: "locked"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "locked"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

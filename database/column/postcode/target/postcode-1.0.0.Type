@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:postcode:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "postcode"
+      name: "postcode"
+      url: "postcode"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "postcode"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

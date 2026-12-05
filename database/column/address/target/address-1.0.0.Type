@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:address:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "address"
+      name: "address"
+      url: "address"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "address"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

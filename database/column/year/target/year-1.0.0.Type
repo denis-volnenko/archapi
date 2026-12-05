@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:year:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "year"
+      name: "year"
+      url: "year"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "year"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

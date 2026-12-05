@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:filename:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "filename"
+      name: "filename"
+      url: "filename"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "filename"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

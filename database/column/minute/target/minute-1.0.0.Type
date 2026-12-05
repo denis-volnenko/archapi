@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:minute:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "minute"
+      name: "minute"
+      url: "minute"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "minute"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

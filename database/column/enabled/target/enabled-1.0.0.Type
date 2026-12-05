@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:enabled:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "enabled"
+      name: "enabled"
+      url: "enabled"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "enabled"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

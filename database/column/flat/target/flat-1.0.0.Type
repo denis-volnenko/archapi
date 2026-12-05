@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:flat:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "flat"
+      name: "flat"
+      url: "flat"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "flat"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []

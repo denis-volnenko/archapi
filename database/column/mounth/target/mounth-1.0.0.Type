@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:mounth:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "mounth"
+      name: "mounth"
+      url: "mounth"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "mounth"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []
