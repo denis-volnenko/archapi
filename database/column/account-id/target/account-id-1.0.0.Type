@@ -1,0 +1,14 @@
+---
+components:
+  types:
+    ru.volnenko.archapi.database.column:account-id:
+      groupId: "ru.volnenko.archapi.database.column"
+      artifactId: "account-id"
+      name: "account_id"
+      url: "account_id"
+      version: "1.0.0"
+      packaging: "Type"
+      description: "account_id"
+      properties:
+        archapi.version: "1.0.0"
+      dependencies: []
