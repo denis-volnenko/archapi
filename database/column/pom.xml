@@ -12,6 +12,48 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
+    <modules> 
+        <module>account-id</module>  
+        <module>address</module>  
+        <module>birthday</module>  
+        <module>count</module>  
+        <module>created</module>  
+        <module>data</module>  
+        <module>day</module>  
+        <module>description</module>  
+        <module>disabled</module>  
+        <module>enabled</module>  
+        <module>file</module>  
+        <module>filename</module>  
+        <module>firstname</module>  
+        <module>flat</module>  
+        <module>gender</module>  
+        <module>hour</module>  
+        <module>house</module>  
+        <module>id</module>  
+        <module>is-deleted</module>  
+        <module>lastname</module>  
+        <module>locked</module>  
+        <module>login</module>  
+        <module>middlename</module>  
+        <module>minute</module>  
+        <module>mounth</module>  
+        <module>name</module>  
+        <module>order-id</module>  
+        <module>password</module>  
+        <module>postcode</module>  
+        <module>removed</module>  
+        <module>second</module>  
+        <module>text</module>  
+        <module>title</module>  
+        <module>total</module>  
+        <module>type</module>  
+        <module>updated</module>  
+        <module>user-id</module>  
+        <module>username</module>  
+        <module>version</module>  
+        <module>year</module> 
+    </modules>  
     <build> 
         <plugins> 
             <plugin> 
