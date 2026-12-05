@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>ru.volnenko.archapi.database.column</groupId>
+    <artifactId>version</artifactId>
+    <version>1.0.0</version>
+    <packaging>Type</packaging>
+    <name>version</name>
+    <description>version</description>
+    <url>version</url>
+    <developers>
+        <developer>
+            <id>volnenko</id>
+            <name>Denis Volnenko</name>
+            <email>denis@volnenko.ru</email>
+        </developer>
+    </developers>
+    <properties>
+        <archapi.version>1.0.0</archapi.version>
+    </properties>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>ru.volnenko.maven.plugin</groupId>
+                <artifactId>archapi-asciidoc-maven-plugin</artifactId>
+                <version>1.0.0</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <archapiEnabled>false</archapiEnabled>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
