@@ -14,7 +14,9 @@
     </developers>  
     <modules> 
         <module>column</module>  
-        <module>service</module> 
+        <module>service</module>  
+        <module>table</module>  
+        <module>type</module> 
     </modules>  
     <build> 
         <plugins> 
