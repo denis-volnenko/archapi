@@ -1,0 +1,4 @@
+Container(TaskService, "Сервис управления задачами", "", "task-service", $tags = "selected")
+
+Container(UserService, "Сервис управления пользователями", "", "user-service", $tags = "selected")
+

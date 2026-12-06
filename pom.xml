@@ -15,6 +15,7 @@
         </developer>
     </developers>
     <modules>
+        <module>archapi</module>
         <module>database</module>
         <module>service</module>
         <module>server</module>

@@ -11,6 +11,19 @@
 - **groupId**: `ru.volnenko.archapi.server.archapi`
 - **artifactId**: `task-service-archapi`
 - **version**: `1.0.0`
+- **packaging**: `ArchApi`
+
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.server.archapi</groupId>
+    <artifactId>task-service-archapi</artifactId>
+    <version>1.0.0</version>
+    <type>ArchApi</type>
+    <scope>compile</scope>
+</dependency>
+````
 
 ## Maven commands
 
