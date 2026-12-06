@@ -15,6 +15,8 @@
         </developer>
     </developers>
     <modules>
+        <module>application</module>
+        <module>balancer</module>
         <module>cicd</module>
         <module>database</module>
         <module>dns</module>
@@ -22,6 +24,7 @@
         <module>llm</module>
         <module>mail</module>
         <module>message</module>
+        <module>web</module>
     </modules>
     <build>
         <plugins>
