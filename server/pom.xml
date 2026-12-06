@@ -15,6 +15,7 @@
         </developer>
     </developers>
     <modules>
+        <module>database</module>
     </modules>
     <build>
         <plugins>
