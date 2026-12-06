@@ -16,6 +16,8 @@
     </developers>
     <modules>
         <module>garage-server</module>
+        <module>git-server</module>
+        <module>ldap-server</module>
         <module>minio-server</module>
         <module>nfs-server</module>
         <module>s3-server</module>

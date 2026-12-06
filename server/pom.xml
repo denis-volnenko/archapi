@@ -15,9 +15,11 @@
         </developer>
     </developers>
     <modules>
+        <module>cicd</module>
         <module>database</module>
         <module>dns</module>
         <module>file</module>
+        <module>llm</module>
         <module>mail</module>
         <module>message</module>
     </modules>

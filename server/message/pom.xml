@@ -18,6 +18,7 @@
         <module>artemis-server</module>
         <module>jms-server</module>
         <module>kafka-server</module>
+        <module>nats-server</module>
         <module>rabbitmq-server</module>
     </modules>
     <build>
