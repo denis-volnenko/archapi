@@ -13,6 +13,15 @@
 - **version**: `1.0.0`
 - **packaging**: `Service`
 
+## Technology stack
+
+- **Java 8**
+- **Maven 3**
+- **ArchApi**
+- **AsciiDoc**
+- **MarkDown**
+- **PlantUML**
+
 ## Maven dependency
 
 ````
@@ -26,6 +35,12 @@
 ````
 
 ## Maven commands
+
+### build maven project
+
+````
+mvn clean install
+````
 
 ### reformat maven project
 

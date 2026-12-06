@@ -27,6 +27,12 @@
 
 ## Maven commands
 
+### build maven project
+
+````
+mvn clean install
+````
+
 ### reformat maven project
 
 ````
