@@ -18,6 +18,15 @@
             <name>Denis Volnenko</name>
         </developer>
     </developers>
+    <dependencies>
+        <dependency>
+            <groupId>ru.volnenko.archapi.database.service</groupId>
+            <artifactId>task-database</artifactId>
+            <version>1.0.0</version>
+            <type>Database</type>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
 
     <build>
         <plugins>
