@@ -7,9 +7,9 @@
     <artifactId>order-index</artifactId>
     <version>1.0.0</version>
     <packaging>Column</packaging>
-    <name>order-index</name>
+    <name>order_index</name>
     <description>индекс заказа</description>
-    <url>order-index</url>
+    <url>order_index</url>
     <developers>
         <developer>
             <id>volnenko</id>
