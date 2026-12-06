@@ -20,6 +20,13 @@
     </developers>
     <dependencies>
         <dependency>
+            <groupId>ru.volnenko.archapi.service</groupId>
+            <artifactId>user-service</artifactId>
+            <version>1.0.0</version>
+            <type>Service</type>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
             <groupId>ru.volnenko.archapi.database.service</groupId>
             <artifactId>task-database</artifactId>
             <version>1.0.0</version>

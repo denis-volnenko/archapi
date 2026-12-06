@@ -1,21 +1,13 @@
 # task-service-archapi
 
-## module info
+## Project info
 
-groupId: ru.volnenko.archapi.server.archapi
-artifactId: task-service-archapi
-type: ArchApi
+- **name**: task-service-archapi
+- **description**: task-service-archapi
+- **url**: task-service-archapi
 
-## archapi commands
+## Project coordinates
 
-### formate xml of pom.xml
-
-----
-mvn archapi-asciidoc:generate -f pom.xml
-----
-
-### generate and refresh archdoc
-
-----
-mvn archapi-asciidoc:generate -f pom.xml
-----
+- **groupId**: `ru.volnenko.archapi.server.archapi`
+- **artifactId**: `task-service-archapi`
+- **version**: `1.0.0`
