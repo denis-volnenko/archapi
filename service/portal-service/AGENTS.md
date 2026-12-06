@@ -4,7 +4,7 @@
 
 - **name**: portal-service
 - **description**: portal-service
-- **url**: portal-service
+- **url**: PortalService
 
 ## Project coordinates
 

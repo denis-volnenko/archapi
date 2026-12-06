@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>subscription-service</name>  
     <description>subscription-service</description>  
-    <url>subscription-service</url>  
+    <url>SubscriptionService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

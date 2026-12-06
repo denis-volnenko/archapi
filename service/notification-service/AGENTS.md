@@ -4,7 +4,7 @@
 
 - **name**: notification-service
 - **description**: notification-service
-- **url**: notification-service
+- **url**: NotificationService
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: product-service
 - **description**: product-service
-- **url**: product-service
+- **url**: ProductService
 
 ## Project coordinates
 

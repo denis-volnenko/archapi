@@ -4,7 +4,7 @@
 
 - **name**: crud-service
 - **description**: crud-service
-- **url**: crud-service
+- **url**: CrudService
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: auth-service
 - **description**: auth-service
-- **url**: auth-service
+- **url**: AuthService
 
 ## Project coordinates
 

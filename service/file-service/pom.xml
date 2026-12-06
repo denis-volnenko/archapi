@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>file-service</name>  
     <description>file-service</description>  
-    <url>file-service</url>  
+    <url>FileService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

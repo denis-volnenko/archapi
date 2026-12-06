@@ -4,7 +4,7 @@
 
 - **name**: scheduler-service
 - **description**: scheduler-service
-- **url**: scheduler-service
+- **url**: SchedulerService
 
 ## Project coordinates
 

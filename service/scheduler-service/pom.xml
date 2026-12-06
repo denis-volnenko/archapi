@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>scheduler-service</name>  
     <description>scheduler-service</description>  
-    <url>scheduler-service</url>  
+    <url>SchedulerService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

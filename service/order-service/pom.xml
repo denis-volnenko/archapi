@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>order-service</name>  
     <description>order-service</description>  
-    <url>order-service</url>  
+    <url>OrderService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

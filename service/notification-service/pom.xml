@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>notification-service</name>  
     <description>notification-service</description>  
-    <url>notification-service</url>  
+    <url>NotificationService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

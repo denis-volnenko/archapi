@@ -4,7 +4,7 @@
 
 - **name**: worker-service
 - **description**: worker-service
-- **url**: worker-service
+- **url**: WorkerService
 
 ## Project coordinates
 

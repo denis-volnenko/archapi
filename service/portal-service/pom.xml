@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>portal-service</name>  
     <description>portal-service</description>  
-    <url>portal-service</url>  
+    <url>PortalService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

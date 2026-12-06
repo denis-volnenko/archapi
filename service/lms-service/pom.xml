@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>lms-service</name>  
     <description>lms-service</description>  
-    <url>lms-service</url>  
+    <url>LmsService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

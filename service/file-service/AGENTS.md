@@ -4,7 +4,7 @@
 
 - **name**: file-service
 - **description**: file-service
-- **url**: file-service
+- **url**: FileService
 
 ## Project coordinates
 

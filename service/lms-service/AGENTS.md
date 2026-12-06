@@ -4,7 +4,7 @@
 
 - **name**: lms-service
 - **description**: lms-service
-- **url**: lms-service
+- **url**: LmsService
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: subscription-service
 - **description**: subscription-service
-- **url**: subscription-service
+- **url**: SubscriptionService
 
 ## Project coordinates
 

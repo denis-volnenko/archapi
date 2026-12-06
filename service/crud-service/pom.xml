@@ -7,7 +7,7 @@
     <packaging>Service</packaging>  
     <name>crud-service</name>  
     <description>crud-service</description>  
-    <url>crud-service</url>  
+    <url>CrudService</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  
