@@ -1,5 +1,0 @@
-@startuml
-!include ../base-library.puml
-HIDE_STEREOTYPE()
-Container(TaskService, "task-service", "", "", $tags = "selected")
-@enduml
