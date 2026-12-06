@@ -15,6 +15,10 @@
         </developer>
     </developers>
     <modules>
+        <module>artemis-server</module>
+        <module>jms-server</module>
+        <module>kafka-server</module>
+        <module>rabbitmq-server</module>
     </modules>
     <build>
         <plugins>

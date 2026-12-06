@@ -16,6 +16,10 @@
     </developers>
     <modules>
         <module>database</module>
+        <module>dns</module>
+        <module>file</module>
+        <module>mail</module>
+        <module>message</module>
     </modules>
     <build>
         <plugins>

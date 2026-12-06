@@ -16,6 +16,20 @@
     </developers>
     <modules>
         <module>mysql-5-server</module>
+        <module>mysql-6-server</module>
+        <module>mysql-8-server</module>
+        <module>mysql-server</module>
+        <module>postgresql-9-server</module>
+        <module>postgresql-10-server</module>
+        <module>postgresql-11-server</module>
+        <module>postgresql-12-server</module>
+        <module>postgresql-13-server</module>
+        <module>postgresql-14-server</module>
+        <module>postgresql-15-server</module>
+        <module>postgresql-16-server</module>
+        <module>postgresql-17-server</module>
+        <module>postgresql-server</module>
+        <module>scylladb-server</module>
     </modules>
     <build>
         <plugins>

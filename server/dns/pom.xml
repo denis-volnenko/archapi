@@ -15,6 +15,10 @@
         </developer>
     </developers>
     <modules>
+        <module>bind-server</module>
+        <module>coredns-server</module>
+        <module>dns-server</module>
+        <module>gslb-server</module>
     </modules>
     <build>
         <plugins>
