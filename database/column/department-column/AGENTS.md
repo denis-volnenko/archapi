@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: department
-- **description**: otdel
+- **description**: отдел
 - **url**: Department
 
 ## Project coordinates

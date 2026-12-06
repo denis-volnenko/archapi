@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>rate</name>  
-    <description>sкорость</description>  
+    <description>скорость</description>  
     <url>Rate</url>  
     <developers> 
         <developer> 

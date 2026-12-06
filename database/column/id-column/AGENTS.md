@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: id
-- **description**: idентификатор
+- **description**: идентификатор
 - **url**: Id
 
 ## Project coordinates

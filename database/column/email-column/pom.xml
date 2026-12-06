@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>email</name>  
-    <description>pочта</description>  
+    <description>почта</description>  
     <url>Email</url>  
     <developers> 
         <developer> 

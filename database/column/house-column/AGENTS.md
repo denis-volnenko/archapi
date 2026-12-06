@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: house
-- **description**: dом
+- **description**: дом
 - **url**: House
 
 ## Project coordinates

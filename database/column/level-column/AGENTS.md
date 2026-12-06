@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: level
-- **description**: uroven
+- **description**: уровень
 - **url**: Level
 
 ## Project coordinates

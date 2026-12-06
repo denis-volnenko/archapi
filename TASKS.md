@@ -24,5 +24,7 @@
 - Создай модуль registry-server в модуле server/file аналогично другим модулям.
 - Создай модуль grafana-server в модуле server/monitoring аналогично другим модулям.
 - Создай модуль arcgocd-server в модуле server/cicd аналогично другим модулям.
+- 
+- Создай модуль dns-vocabulary в модуле vocabulary/network аналогично другим модулям.
 
 ## Готово

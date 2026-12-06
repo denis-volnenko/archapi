@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: email
-- **description**: pочта
+- **description**: почта
 - **url**: Email
 
 ## Project coordinates

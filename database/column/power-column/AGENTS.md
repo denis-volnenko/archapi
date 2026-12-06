@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: power
-- **description**: mощность
+- **description**: мощность
 - **url**: Power
 
 ## Project coordinates

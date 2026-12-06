@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: longitude
-- **description**: dолгота
+- **description**: долгота
 - **url**: Longitude
 
 ## Project coordinates

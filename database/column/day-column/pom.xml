@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>day</name>  
-    <description>dень</description>  
+    <description>день</description>  
     <url>Day</url>  
     <developers> 
         <developer> 

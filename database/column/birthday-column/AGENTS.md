@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: birthday
-- **description**: dата рождения
+- **description**: дата рождения
 - **url**: Birthday
 
 ## Project coordinates

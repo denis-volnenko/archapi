@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: model
-- **description**: mодель
+- **description**: модель
 - **url**: Model
 
 ## Project coordinates

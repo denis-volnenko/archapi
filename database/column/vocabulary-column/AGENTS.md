@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: vocabulary
-- **description**: slovar
+- **description**: словарь
 - **url**: Vocabulary
 
 ## Project coordinates

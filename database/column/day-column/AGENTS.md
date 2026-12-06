@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: day
-- **description**: dень
+- **description**: день
 - **url**: Day
 
 ## Project coordinates

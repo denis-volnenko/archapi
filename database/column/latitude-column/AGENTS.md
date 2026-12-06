@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: latitude
-- **description**: shirota
+- **description**: широта
 - **url**: Latitude
 
 ## Project coordinates

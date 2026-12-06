@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>longitude</name>  
-    <description>dолгота</description>  
+    <description>долгота</description>  
     <url>Longitude</url>  
     <developers> 
         <developer> 

@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: finished
-- **description**: zavershen
+- **description**: завершён
 - **url**: Finished
 
 ## Project coordinates

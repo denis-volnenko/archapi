@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>domain</name>  
-    <description>dомен</description>  
+    <description>домен</description>  
     <url>Domain</url>  
     <developers> 
         <developer> 

@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>department</name>  
-    <description>otdel</description>  
+    <description>отдел</description>  
     <url>Department</url>  
     <developers> 
         <developer> 

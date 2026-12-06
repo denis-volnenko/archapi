@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>id</name>  
-    <description>idентификатор</description>  
+    <description>идентификатор</description>  
     <url>Id</url>  
     <developers> 
         <developer> 

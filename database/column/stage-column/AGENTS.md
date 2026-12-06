@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: stage
-- **description**: etap
+- **description**: этап
 - **url**: Stage
 
 ## Project coordinates

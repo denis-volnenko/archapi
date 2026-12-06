@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: domain
-- **description**: dомен
+- **description**: домен
 - **url**: Domain
 
 ## Project coordinates

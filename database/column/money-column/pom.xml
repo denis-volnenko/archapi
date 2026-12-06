@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>money</name>  
-    <description>dеньги</description>  
+    <description>деньги</description>  
     <url>Money</url>  
     <developers> 
         <developer> 

@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: rate
-- **description**: sкорость
+- **description**: скорость
 - **url**: Rate
 
 ## Project coordinates

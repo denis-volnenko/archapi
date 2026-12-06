@@ -3,7 +3,7 @@
 ## Project info
 
 - **name**: worker
-- **description**: rabochiy
+- **description**: рабочий
 - **url**: Worker
 
 ## Project coordinates

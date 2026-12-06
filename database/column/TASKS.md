@@ -14,21 +14,6 @@
 - Модули в файле pom.xml должны быть отсортированы по алфавиту.
 
 ## Бэклог
-- [ ] **TASK-81: Создать модуль result-column аналогично другим модулям**
-- [ ] **TASK-82: Создать модуль amount-column аналогично другим модулям**
-- [ ] **TASK-83: Создать модуль sum-column аналогично другим модулям**
-- [ ] **TASK-84: Создать модуль entity-column аналогично другим модулям**
-- [ ] **TASK-85: Создать модуль zip-code-column аналогично другим модулям**
-- [ ] **TASK-86: Создать модуль audio-column аналогично другим модулям**
-- [ ] **TASK-87: Создать модуль video-column аналогично другим модулям**
-- [ ] **TASK-88: Создать модуль attachment-column аналогично другим модулям**
-- [ ] **TASK-89: Создать модуль direction-column аналогично другим модулям**
-- [ ] **TASK-90: Создать модуль client-column аналогично другим модулям**
-- [ ] **TASK-91: Создать модуль car-column аналогично другим модулям**
-- [ ] **TASK-92: Создать модуль vehicle-column аналогично другим модулям**
-- [ ] **TASK-93: Создать модуль inn-column аналогично другим модулям**
-- [ ] **TASK-94: Создать модуль snils-column аналогично другим модулям**
-- [ ] **TASK-95: Создать модуль ogrn-column аналогично другим модулям**
 
 ## В работе
 
@@ -113,3 +98,18 @@
 - [x] **TASK-77: Создать модуль accepted аналогично другим модулям**
 - [x] **TASK-78: Создать модуль rejected аналогично другим модулям**
 - [x] **TASK-79: Создать модуль work-place аналогично другим модулям**
+- [x] **TASK-81: Создать модуль result-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-82: Создать модуль amount-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-83: Создать модуль sum-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-84: Создать модуль entity-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-85: Создать модуль zip-code-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-86: Создать модуль audio-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-87: Создать модуль video-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-88: Создать модуль attachment-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-89: Создать модуль direction-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-90: Создать модуль client-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-91: Создать модуль car-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-92: Создать модуль vehicle-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-93: Создать модуль inn-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-94: Создать модуль snils-column аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-95: Создать модуль ogrn-column аналогично другим модулям** – module added, pom updated, description corrected

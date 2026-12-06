@@ -6,7 +6,7 @@
     <version>1.0.0</version>  
     <packaging>Column</packaging>  
     <name>birthday</name>  
-    <description>dата рождения</description>  
+    <description>дата рождения</description>  
     <url>Birthday</url>  
     <developers> 
         <developer> 

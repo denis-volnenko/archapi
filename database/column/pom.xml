@@ -17,11 +17,16 @@
         <module>account-id-column</module>  
         <module>address-column</module>  
         <module>age-column</module>  
+        <module>amount-column</module>  
+        <module>attachment-column</module>  
         <module>attribute-column</module>  
+        <module>audio-column</module>  
         <module>avatar-column</module>  
         <module>birthday-column</module>  
         <module>browser-column</module>  
+        <module>car-column</module>  
         <module>class-column</module>  
+        <module>client-column</module>  
         <module>color-column</module>  
         <module>company-column</module>  
         <module>complete-column</module>  
@@ -35,6 +40,7 @@
         <module>day-column</module>  
         <module>department-column</module>  
         <module>description-column</module>  
+        <module>direction-column</module>  
         <module>disabled-column</module>  
         <module>discount-column</module>  
         <module>dns-column</module>  
@@ -43,6 +49,7 @@
         <module>education-column</module>  
         <module>email-column</module>  
         <module>enabled-column</module>  
+        <module>entity-column</module>  
         <module>event-column</module>  
         <module>expired-column</module>  
         <module>field-column</module>  
@@ -62,6 +69,7 @@
         <module>house-column</module>  
         <module>id-column</module>  
         <module>image-column</module>  
+        <module>inn-column</module>  
         <module>ip-column</module>  
         <module>is-deleted-column</module>  
         <module>lastname-column</module>  
@@ -83,6 +91,7 @@
         <module>name-column</module>  
         <module>network-column</module>  
         <module>number-column</module>  
+        <module>ogrn-column</module>  
         <module>order-column</module>  
         <module>order-id-column</module>  
         <module>order-index-column</module>  
@@ -104,6 +113,7 @@
         <module>rate-column</module>  
         <module>rejected-column</module>  
         <module>removed-column</module>  
+        <module>result-column</module>  
         <module>role-column</module>  
         <module>school-column</module>
         <module>second-column</module>  
@@ -111,11 +121,13 @@
         <module>shop-column</module>  
         <module>short-name-column</module>  
         <module>size-column</module>  
+        <module>snils-column</module>  
         <module>speed-column</module>  
         <module>stage-column</module>  
         <module>started-column</module>  
         <module>state-column</module>  
         <module>street-column</module>  
+        <module>sum-column</module>  
         <module>system-column</module>  
         <module>tag-column</module>  
         <module>text-column</module>  
@@ -128,7 +140,9 @@
         <module>user-column</module>  
         <module>user-id-column</module>  
         <module>username-column</module>  
+        <module>vehicle-column</module>  
         <module>version-column</module>  
+        <module>video-column</module>  
         <module>vocabulary-column</module>  
         <module>volume-column</module>  
         <module>web-site-column</module>  
@@ -138,6 +152,7 @@
         <module>work-place-column</module>  
         <module>worker-column</module>  
         <module>year-column</module> 
+        <module>zip-code-column</module>  
     </modules>  
     <build> 
         <plugins> 
