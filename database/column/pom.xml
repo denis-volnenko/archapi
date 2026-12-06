@@ -12,16 +12,20 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
-    <modules> 
+    
+<modules> 
         <module>account-id</module>  
+        <module>accepted</module>  
         <module>address</module>  
         <module>age</module>  
         <module>attribute</module>  
         <module>avatar</module>  
         <module>birthday</module>  
         <module>browser</module>  
+        <module>class</module>  
         <module>color</module>  
         <module>company</module>  
+        <module>connection</module>  
         <module>complete</module>  
         <module>cost</module>  
         <module>count</module>  
@@ -35,6 +39,7 @@
         <module>discount</module>  
         <module>domain</module>  
         <module>department</module>  
+        <module>document</module>  
         <module>education</module>  
         <module>event</module>  
         <module>email</module>  
@@ -44,9 +49,13 @@
         <module>file</module>  
         <module>filename</module>  
         <module>firstname</module>  
+        <module>finished</module>  
         <module>flat</module>  
+        <module>folder</module>  
         <module>full-name</module>  
         <module>gender</module>  
+        <module>group</module>  
+        <module>group-id</module>  
         <module>height</module>  
         <module>home-phone</module>  
         <module>hour</module>  
@@ -57,12 +66,14 @@
         <module>is-deleted</module>  
         <module>lastname</module>  
         <module>latitude</module>  
+        <module>limit</module>  
         <module>level</module>  
         <module>link</module>  
         <module>locked</module>  
         <module>login</module>  
         <module>longitude</module>  
         <module>menu</module>  
+        <module>message</module>  
         <module>middlename</module>  
         <module>mobile</module>  
         <module>minute</module>  
@@ -72,7 +83,9 @@
         <module>name</module>  
         <module>network</module>  
         <module>number</module>  
+        <module>order</module>  
         <module>order-id</module>  
+        <module>order-index</module>  
         <module>organization</module>  
         <module>owner</module>  
         <module>owner-id</module>  
@@ -87,6 +100,7 @@
         <module>property</module>  
         <module>rate</module>  
         <module>removed</module>  
+        <module>rejected</module>  
         <module>role</module>  
         <module>position</module>  
         <module>power</module>  
@@ -97,6 +111,7 @@
         <module>size</module>  
         <module>speed</module>  
         <module>stage</module>  
+        <module>started</module>  
         <module>state</module>  
         <module>street</module>  
         <module>system</module>  
@@ -117,14 +132,12 @@
         <module>web-site</module>  
         <module>week</module>  
         <module>weight</module>  
+        <module>work-place</module>  
         <module>work-phone</module>  
         <module>worker</module>  
         <module>year</module>  
-        <module>class</module>  
-        <module>connection</module>  
-        <module>finished</module>  
-        <module>started</module> 
-    </modules>  
+</modules>  
+    
     <build> 
         <plugins> 
             <plugin> 
