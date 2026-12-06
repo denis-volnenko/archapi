@@ -89,8 +89,9 @@
         <module>organization-column</module>  
         <module>owner-column</module>  
         <module>owner-id-column</module>  
-        <module>password-column</module>  
-        <module>percent-column</module>  
+        <module>path-column</module>
+        <module>password-column</module>
+        <module>percent-column</module>
         <module>pid-column</module>  
         <module>pin-column</module>  
         <module>phone-column</module>  
@@ -105,7 +106,8 @@
         <module>position-column</module>  
         <module>power-column</module>  
         <module>second-column</module>  
-        <module>school-column</module>  
+        <module>seria-column</module>
+        <module>school-column</module>
         <module>shop-column</module>  
         <module>short-name-column</module>  
         <module>size-column</module>  
