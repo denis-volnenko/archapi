@@ -14,7 +14,7 @@
     </developers>  
     <modules> 
         <module>account-id</module>  
-        <module>accepted</module>  
+        <module>accepted-column</module>
         <module>address</module>  
         <module>age</module>  
         <module>attribute</module>  

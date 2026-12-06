@@ -9,7 +9,7 @@
 ## Project coordinates
 
 - **groupId**: `ru.volnenko.archapi.database.column`
-- **artifactId**: `accepted`
+- **artifactId**: `accepted-column`
 - **version**: `1.0.0`
 - **packaging**: `Column`
 
@@ -27,7 +27,7 @@
 ````
 <dependency>
     <groupId>ru.volnenko.archapi.database.column</groupId>
-    <artifactId>accepted</artifactId>
+    <artifactId>accepted-column</artifactId>
     <version>1.0.0</version>
     <type>Column</type>
     <scope>compile</scope>
