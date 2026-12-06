@@ -13,6 +13,18 @@
 - **version**: `1.0.0`
 - **packaging**: `Server`
 
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.server.application</groupId>
+    <artifactId>glassfish-server</artifactId>
+    <version>1.0.0</version>
+    <type>Server</type>
+    <scope>compile</scope>
+</dependency>
+````
+
 ## Maven commands
 
 ### reformat maven project

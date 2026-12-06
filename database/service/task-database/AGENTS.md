@@ -13,6 +13,18 @@
 - **version**: `1.0.0`
 - **packaging**: `Database`
 
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.database.service</groupId>
+    <artifactId>task-database</artifactId>
+    <version>1.0.0</version>
+    <type>Database</type>
+    <scope>compile</scope>
+</dependency>
+````
+
 ## Maven commands
 
 ### reformat maven project

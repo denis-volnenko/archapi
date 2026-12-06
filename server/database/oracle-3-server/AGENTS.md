@@ -13,6 +13,18 @@
 - **version**: `1.0.0`
 - **packaging**: `Server`
 
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.server.database</groupId>
+    <artifactId>oracle-3-server</artifactId>
+    <version>1.0.0</version>
+    <type>Server</type>
+    <scope>compile</scope>
+</dependency>
+````
+
 ## Maven commands
 
 ### reformat maven project

@@ -13,6 +13,18 @@
 - **version**: `1.0.0`
 - **packaging**: `Service`
 
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.service</groupId>
+    <artifactId>portal-service</artifactId>
+    <version>1.0.0</version>
+    <type>Service</type>
+    <scope>compile</scope>
+</dependency>
+````
+
 ## Maven commands
 
 ### reformat maven project
