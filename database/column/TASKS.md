@@ -97,3 +97,4 @@
 - [x] **TASK-64: Создать модуль connection аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-65: Создать модуль started аналогично другим модулям** – module added, pom updated, description corrected
 - [x] **TASK-66: Создать модуль finished аналогично другим модулям** – module added, pom updated, description corrected
+- [x] **TASK-80: Создать модуль dns аналогично другим модулям** – module added, pom updated, description corrected

@@ -37,6 +37,7 @@
         <module>description</module>  
         <module>disabled</module>  
         <module>discount</module>  
+        <module>dns</module>  
         <module>domain</module>  
         <module>department</module>  
         <module>document</module>  
