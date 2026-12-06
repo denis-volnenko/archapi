@@ -35,6 +35,13 @@
             <type>Server</type>
             <scope>compile</scope>
         </dependency>
+        <dependency>
+            <groupId>ru.volnenko.archapi.service</groupId>
+            <artifactId>task-service</artifactId>
+            <version>1.0.0</version>
+            <type>Service</type>
+            <scope>compile</scope>
+        </dependency>
     </dependencies>
     <build>
         <plugins>
