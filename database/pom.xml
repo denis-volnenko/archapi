@@ -19,6 +19,7 @@
         <module>mysql</module>
         <module>postgres</module>
         <module>type</module>
+        <module>service</module>
     </modules>
     <build>
         <plugins>
