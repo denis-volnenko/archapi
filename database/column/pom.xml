@@ -12,8 +12,7 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
-    
-<modules> 
+    <modules> 
         <module>account-id</module>  
         <module>accepted</module>  
         <module>address</module>  
@@ -136,9 +135,8 @@
         <module>work-place</module>  
         <module>work-phone</module>  
         <module>worker</module>  
-        <module>year</module>  
-</modules>  
-    
+        <module>year</module> 
+    </modules>  
     <build> 
         <plugins> 
             <plugin> 
