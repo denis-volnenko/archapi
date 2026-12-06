@@ -1,15 +1,15 @@
-# task-table
+# account-table
 
 ## Project info
 
-- **name**: task-table
-- **description**: task-table
-- **url**: TaskTable
+- **name**: account-table
+- **description**: account-table
+- **url**: AccountTable
 
 ## Project coordinates
 
 - **groupId**: `ru.volnenko.archapi.database.table`
-- **artifactId**: `task-table`
+- **artifactId**: `account-table`
 - **version**: `1.0.0`
 - **packaging**: `Table`
 
@@ -27,7 +27,7 @@
 ````
 <dependency>
     <groupId>ru.volnenko.archapi.database.table</groupId>
-    <artifactId>task-table</artifactId>
+    <artifactId>account-table</artifactId>
     <version>1.0.0</version>
     <type>Table</type>
     <scope>compile</scope>

@@ -2,12 +2,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">  
     <modelVersion>4.0.0</modelVersion>  
     <groupId>ru.volnenko.archapi.database.table</groupId>
-    <artifactId>task-table</artifactId>
+    <artifactId>account-table</artifactId>
     <version>1.0.0</version>  
     <packaging>Table</packaging>
-    <name>task-table</name>
-    <description>task-table</description>
-    <url>TaskTable</url>
+    <name>account-table</name>
+    <description>account-table</description>
+    <url>AccountTable</url>
     <developers> 
         <developer> 
             <id>volnenko</id>  
