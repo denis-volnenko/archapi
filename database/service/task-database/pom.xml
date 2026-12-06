@@ -9,7 +9,7 @@
     <packaging>Database</packaging>
     <name>task-database</name>
     <description>База данных сервиса task-service</description>
-    <url>task-database</url>
+    <url>TaskDatabase</url>
     <developers>
         <developer>
             <id>volnenko</id>
