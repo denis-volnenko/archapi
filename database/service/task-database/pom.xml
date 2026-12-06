@@ -8,7 +8,7 @@
     <version>1.0.0</version>
     <packaging>Database</packaging>
     <name>task-database</name>
-    <description>task-database</description>
+    <description>База данных сервиса task-service</description>
     <url>task-database</url>
     <developers>
         <developer>
