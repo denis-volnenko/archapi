@@ -6,8 +6,8 @@
     <version>1.0.0</version>
     <packaging>Service</packaging>
     <name>user-service</name>
-    <description>user-service</description>
-    <url>user-service</url>
+    <description>Сервис управления пользователями</description>
+    <url>UserService</url>
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>

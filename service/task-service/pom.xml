@@ -7,7 +7,7 @@
     <packaging>Service</packaging>
     <name>task-service</name>
     <description>Сервис управления задачами</description>
-    <url>task-service</url>
+    <url>TaskService</url>
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>
