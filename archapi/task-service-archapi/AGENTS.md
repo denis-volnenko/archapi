@@ -4,7 +4,7 @@
 
 - **name**: task-service-archapi
 - **description**: task-service-archapi
-- **url**: task-service-archapi
+- **url**: TaskServiceArchapi
 
 ## Project coordinates
 

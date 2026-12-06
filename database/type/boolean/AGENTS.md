@@ -4,7 +4,7 @@
 
 - **name**: boolean
 - **description**: boolean
-- **url**: boolean
+- **url**: Boolean
 
 ## Project coordinates
 

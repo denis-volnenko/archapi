@@ -7,7 +7,7 @@
     <packaging>Type</packaging>  
     <name>date</name>  
     <description>date</description>  
-    <url>date</url>  
+    <url>Date</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

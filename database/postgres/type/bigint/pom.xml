@@ -7,7 +7,7 @@
     <packaging>Type</packaging>  
     <name>bigint</name>  
     <description>bigint</description>  
-    <url>bigint</url>  
+    <url>Bigint</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

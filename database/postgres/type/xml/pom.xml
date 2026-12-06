@@ -7,7 +7,7 @@
     <packaging>Type</packaging>
     <name>xml</name>
     <description>xml</description>
-    <url>xml</url>
+    <url>Xml</url>
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>

@@ -4,7 +4,7 @@
 
 - **name**: date
 - **description**: date
-- **url**: date
+- **url**: Date
 
 ## Project coordinates
 

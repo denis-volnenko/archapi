@@ -7,7 +7,7 @@
     <packaging>Type</packaging>  
     <name>boolean</name>  
     <description>boolean</description>  
-    <url>boolean</url>  
+    <url>Boolean</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

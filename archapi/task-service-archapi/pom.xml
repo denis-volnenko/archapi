@@ -7,7 +7,7 @@
     <packaging>ArchApi</packaging>  
     <name>task-service-archapi</name>  
     <description>task-service-archapi</description>  
-    <url>task-service-archapi</url>  
+    <url>TaskServiceArchapi</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

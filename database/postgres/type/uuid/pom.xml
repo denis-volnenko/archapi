@@ -7,7 +7,7 @@
     <packaging>Type</packaging>
     <name>uuid</name>
     <description>uuid</description>
-    <url>uuid</url>
+    <url>Uuid</url>
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>
