@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>postgresql-19-server</name>  
     <description>postgresql-19-server</description>  
-    <url>postgresql-19-server</url>  
+    <url>Postgresql19Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

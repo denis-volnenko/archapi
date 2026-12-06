@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>etcd-server</name>  
     <description>etcd-server</description>  
-    <url>etcd-server</url>  
+    <url>EtcdServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

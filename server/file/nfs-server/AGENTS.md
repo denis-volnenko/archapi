@@ -4,7 +4,7 @@
 
 - **name**: nfs-server
 - **description**: nfs-server
-- **url**: nfs-server
+- **url**: NfsServer
 
 ## Project coordinates
 

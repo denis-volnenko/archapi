@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>wildfly-server</name>  
     <description>wildfly-server</description>  
-    <url>wildfly-server</url>  
+    <url>WildflyServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

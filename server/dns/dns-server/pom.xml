@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>dns-server</name>  
     <description>dns-server</description>  
-    <url>dns-server</url>  
+    <url>DnsServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

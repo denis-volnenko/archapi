@@ -4,7 +4,7 @@
 
 - **name**: scylladb-server
 - **description**: scylladb-server
-- **url**: scylladb-server
+- **url**: ScylladbServer
 
 ## Project coordinates
 

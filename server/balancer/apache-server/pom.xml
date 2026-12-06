@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>apache-server</name>  
     <description>apache-server</description>  
-    <url>apache-server</url>  
+    <url>ApacheServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -4,7 +4,7 @@
 
 - **name**: samba-server
 - **description**: samba-server
-- **url**: samba-server
+- **url**: SambaServer
 
 ## Project coordinates
 

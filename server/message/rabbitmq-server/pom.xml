@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>rabbitmq-server</name>  
     <description>rabbitmq-server</description>  
-    <url>rabbitmq-server</url>  
+    <url>RabbitmqServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

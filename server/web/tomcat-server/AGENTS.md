@@ -4,7 +4,7 @@
 
 - **name**: tomcat-server
 - **description**: tomcat-server
-- **url**: tomcat-server
+- **url**: TomcatServer
 
 ## Project coordinates
 

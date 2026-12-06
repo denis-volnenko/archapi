@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>scylladb-server</name>  
     <description>scylladb-server</description>  
-    <url>scylladb-server</url>  
+    <url>ScylladbServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

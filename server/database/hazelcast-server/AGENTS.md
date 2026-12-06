@@ -4,7 +4,7 @@
 
 - **name**: hazelcast-server
 - **description**: hazelcast-server
-- **url**: hazelcast-server
+- **url**: HazelcastServer
 
 ## Project coordinates
 

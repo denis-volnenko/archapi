@@ -4,7 +4,7 @@
 
 - **name**: apache-server
 - **description**: apache-server
-- **url**: apache-server
+- **url**: ApacheServer
 
 ## Project coordinates
 

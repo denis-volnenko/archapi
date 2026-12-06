@@ -4,7 +4,7 @@
 
 - **name**: artemis-server
 - **description**: artemis-server
-- **url**: artemis-server
+- **url**: ArtemisServer
 
 ## Project coordinates
 

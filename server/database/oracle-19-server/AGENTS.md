@@ -4,7 +4,7 @@
 
 - **name**: oracle-19-server
 - **description**: oracle-19-server
-- **url**: oracle-19-server
+- **url**: Oracle19Server
 
 ## Project coordinates
 

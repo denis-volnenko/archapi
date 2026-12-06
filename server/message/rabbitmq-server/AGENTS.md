@@ -4,7 +4,7 @@
 
 - **name**: rabbitmq-server
 - **description**: rabbitmq-server
-- **url**: rabbitmq-server
+- **url**: RabbitmqServer
 
 ## Project coordinates
 

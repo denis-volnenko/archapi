@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>garage-server</name>  
     <description>garage-server</description>  
-    <url>garage-server</url>  
+    <url>GarageServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

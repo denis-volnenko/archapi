@@ -4,7 +4,7 @@
 
 - **name**: gslb-server
 - **description**: gslb-server
-- **url**: gslb-server
+- **url**: GslbServer
 
 ## Project coordinates
 

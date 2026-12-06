@@ -4,7 +4,7 @@
 
 - **name**: ldap-server
 - **description**: ldap-server
-- **url**: ldap-server
+- **url**: LdapServer
 
 ## Project coordinates
 

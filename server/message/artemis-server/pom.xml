@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>artemis-server</name>  
     <description>artemis-server</description>  
-    <url>artemis-server</url>  
+    <url>ArtemisServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

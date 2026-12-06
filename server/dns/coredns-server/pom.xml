@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>coredns-server</name>  
     <description>coredns-server</description>  
-    <url>coredns-server</url>  
+    <url>CorednsServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

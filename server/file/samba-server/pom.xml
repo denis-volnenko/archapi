@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>samba-server</name>  
     <description>samba-server</description>  
-    <url>samba-server</url>  
+    <url>SambaServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

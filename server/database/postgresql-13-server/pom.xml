@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>postgresql-13-server</name>  
     <description>postgresql-13-server</description>  
-    <url>postgresql-13-server</url>  
+    <url>Postgresql13Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

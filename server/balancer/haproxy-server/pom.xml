@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>haproxy-server</name>  
     <description>haproxy-server</description>  
-    <url>haproxy-server</url>  
+    <url>HaproxyServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

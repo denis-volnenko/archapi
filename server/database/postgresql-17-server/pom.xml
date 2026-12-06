@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>postgresql-17-server</name>  
     <description>postgresql-17-server</description>  
-    <url>postgresql-17-server</url>  
+    <url>Postgresql17Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

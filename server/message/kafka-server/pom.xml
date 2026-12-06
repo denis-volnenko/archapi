@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>kafka-server</name>  
     <description>kafka-server</description>  
-    <url>kafka-server</url>  
+    <url>KafkaServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -4,7 +4,7 @@
 
 - **name**: mysql-5-server
 - **description**: mysql-5-server
-- **url**: mysql-5-server
+- **url**: Mysql5Server
 
 ## Project coordinates
 

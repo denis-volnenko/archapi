@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>bind-server</name>  
     <description>bind-server</description>  
-    <url>bind-server</url>  
+    <url>BindServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

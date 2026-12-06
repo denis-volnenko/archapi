@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>git-server</name>  
     <description>git-server</description>  
-    <url>git-server</url>  
+    <url>GitServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

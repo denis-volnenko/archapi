@@ -4,7 +4,7 @@
 
 - **name**: glassfish-server
 - **description**: glassfish-server
-- **url**: glassfish-server
+- **url**: GlassfishServer
 
 ## Project coordinates
 

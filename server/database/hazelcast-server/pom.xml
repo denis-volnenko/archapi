@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>hazelcast-server</name>  
     <description>hazelcast-server</description>  
-    <url>hazelcast-server</url>  
+    <url>HazelcastServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

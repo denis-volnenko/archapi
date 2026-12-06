@@ -4,7 +4,7 @@
 
 - **name**: minio-server
 - **description**: minio-server
-- **url**: minio-server
+- **url**: MinioServer
 
 ## Project coordinates
 

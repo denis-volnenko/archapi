@@ -4,7 +4,7 @@
 
 - **name**: garage-server
 - **description**: garage-server
-- **url**: garage-server
+- **url**: GarageServer
 
 ## Project coordinates
 

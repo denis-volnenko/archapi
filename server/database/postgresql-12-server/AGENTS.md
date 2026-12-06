@@ -4,7 +4,7 @@
 
 - **name**: postgresql-12-server
 - **description**: postgresql-12-server
-- **url**: postgresql-12-server
+- **url**: Postgresql12Server
 
 ## Project coordinates
 

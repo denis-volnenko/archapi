@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>valkey-server</name>  
     <description>valkey-server</description>  
-    <url>valkey-server</url>  
+    <url>ValkeyServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

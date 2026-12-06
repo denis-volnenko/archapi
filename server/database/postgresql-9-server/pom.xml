@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>postgresql-9-server</name>  
     <description>postgresql-9-server</description>  
-    <url>postgresql-9-server</url>  
+    <url>Postgresql9Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

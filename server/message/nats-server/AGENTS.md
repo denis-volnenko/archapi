@@ -4,7 +4,7 @@
 
 - **name**: nats-server
 - **description**: nats-server
-- **url**: nats-server
+- **url**: NatsServer
 
 ## Project coordinates
 

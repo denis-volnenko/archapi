@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>oracle-7-server</name>  
     <description>oracle-7-server</description>  
-    <url>oracle-7-server</url>  
+    <url>Oracle7Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

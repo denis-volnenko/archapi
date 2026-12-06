@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>jenkins-server</name>  
     <description>jenkins-server</description>  
-    <url>jenkins-server</url>  
+    <url>JenkinsServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

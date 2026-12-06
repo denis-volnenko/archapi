@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>weblogic-server</name>  
     <description>weblogic-server</description>  
-    <url>weblogic-server</url>  
+    <url>WeblogicServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

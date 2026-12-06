@@ -4,7 +4,7 @@
 
 - **name**: imap-server
 - **description**: imap-server
-- **url**: imap-server
+- **url**: ImapServer
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: kafka-server
 - **description**: kafka-server
-- **url**: kafka-server
+- **url**: KafkaServer
 
 ## Project coordinates
 

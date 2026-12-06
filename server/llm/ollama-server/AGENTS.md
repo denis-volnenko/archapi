@@ -4,7 +4,7 @@
 
 - **name**: ollama-server
 - **description**: ollama-server
-- **url**: ollama-server
+- **url**: OllamaServer
 
 ## Project coordinates
 

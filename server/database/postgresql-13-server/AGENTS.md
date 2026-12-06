@@ -4,7 +4,7 @@
 
 - **name**: postgresql-13-server
 - **description**: postgresql-13-server
-- **url**: postgresql-13-server
+- **url**: Postgresql13Server
 
 ## Project coordinates
 

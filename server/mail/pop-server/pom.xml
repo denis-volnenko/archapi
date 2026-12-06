@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>pop-server</name>  
     <description>pop-server</description>  
-    <url>pop-server</url>  
+    <url>PopServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

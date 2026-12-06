@@ -4,7 +4,7 @@
 
 - **name**: mysql-8-server
 - **description**: mysql-8-server
-- **url**: mysql-8-server
+- **url**: Mysql8Server
 
 ## Project coordinates
 

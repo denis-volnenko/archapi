@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>smtp-server</name>  
     <description>smtp-server</description>  
-    <url>smtp-server</url>  
+    <url>SmtpServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>imap-server</name>  
     <description>imap-server</description>  
-    <url>imap-server</url>  
+    <url>ImapServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

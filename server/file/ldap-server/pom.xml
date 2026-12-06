@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>ldap-server</name>  
     <description>ldap-server</description>  
-    <url>ldap-server</url>  
+    <url>LdapServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -4,7 +4,7 @@
 
 - **name**: etcd-server
 - **description**: etcd-server
-- **url**: etcd-server
+- **url**: EtcdServer
 
 ## Project coordinates
 

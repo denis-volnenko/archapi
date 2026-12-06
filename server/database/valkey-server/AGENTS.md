@@ -4,7 +4,7 @@
 
 - **name**: valkey-server
 - **description**: valkey-server
-- **url**: valkey-server
+- **url**: ValkeyServer
 
 ## Project coordinates
 

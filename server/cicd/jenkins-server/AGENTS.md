@@ -4,7 +4,7 @@
 
 - **name**: jenkins-server
 - **description**: jenkins-server
-- **url**: jenkins-server
+- **url**: JenkinsServer
 
 ## Project coordinates
 

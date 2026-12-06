@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>ollama-server</name>  
     <description>ollama-server</description>  
-    <url>ollama-server</url>  
+    <url>OllamaServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

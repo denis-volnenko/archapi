@@ -4,7 +4,7 @@
 
 - **name**: dns-server
 - **description**: dns-server
-- **url**: dns-server
+- **url**: DnsServer
 
 ## Project coordinates
 

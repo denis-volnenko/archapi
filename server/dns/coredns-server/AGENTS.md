@@ -4,7 +4,7 @@
 
 - **name**: coredns-server
 - **description**: coredns-server
-- **url**: coredns-server
+- **url**: CorednsServer
 
 ## Project coordinates
 

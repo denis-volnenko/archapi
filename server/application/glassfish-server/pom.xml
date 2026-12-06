@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>glassfish-server</name>  
     <description>glassfish-server</description>  
-    <url>glassfish-server</url>  
+    <url>GlassfishServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

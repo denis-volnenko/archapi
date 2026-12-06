@@ -4,7 +4,7 @@
 
 - **name**: git-server
 - **description**: git-server
-- **url**: git-server
+- **url**: GitServer
 
 ## Project coordinates
 

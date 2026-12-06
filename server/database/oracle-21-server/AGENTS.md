@@ -4,7 +4,7 @@
 
 - **name**: oracle-21-server
 - **description**: oracle-21-server
-- **url**: oracle-21-server
+- **url**: Oracle21Server
 
 ## Project coordinates
 

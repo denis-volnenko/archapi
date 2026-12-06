@@ -4,7 +4,7 @@
 
 - **name**: weblogic-server
 - **description**: weblogic-server
-- **url**: weblogic-server
+- **url**: WeblogicServer
 
 ## Project coordinates
 

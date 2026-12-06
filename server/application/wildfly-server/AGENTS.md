@@ -4,7 +4,7 @@
 
 - **name**: wildfly-server
 - **description**: wildfly-server
-- **url**: wildfly-server
+- **url**: WildflyServer
 
 ## Project coordinates
 

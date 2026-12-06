@@ -4,7 +4,7 @@
 
 - **name**: jms-server
 - **description**: jms-server
-- **url**: jms-server
+- **url**: JmsServer
 
 ## Project coordinates
 

@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>minio-server</name>  
     <description>minio-server</description>  
-    <url>minio-server</url>  
+    <url>MinioServer</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

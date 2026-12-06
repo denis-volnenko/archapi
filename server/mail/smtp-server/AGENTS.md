@@ -4,7 +4,7 @@
 
 - **name**: smtp-server
 - **description**: smtp-server
-- **url**: smtp-server
+- **url**: SmtpServer
 
 ## Project coordinates
 

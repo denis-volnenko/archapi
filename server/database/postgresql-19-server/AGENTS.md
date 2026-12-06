@@ -4,7 +4,7 @@
 
 - **name**: postgresql-19-server
 - **description**: postgresql-19-server
-- **url**: postgresql-19-server
+- **url**: Postgresql19Server
 
 ## Project coordinates
 

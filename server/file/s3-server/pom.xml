@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>s3-server</name>  
     <description>s3-server</description>  
-    <url>s3-server</url>  
+    <url>S3Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

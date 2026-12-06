@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>mysql-5-server</name>  
     <description>mysql-5-server</description>  
-    <url>mysql-5-server</url>  
+    <url>Mysql5Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

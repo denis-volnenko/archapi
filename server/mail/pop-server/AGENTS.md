@@ -4,7 +4,7 @@
 
 - **name**: pop-server
 - **description**: pop-server
-- **url**: pop-server
+- **url**: PopServer
 
 ## Project coordinates
 

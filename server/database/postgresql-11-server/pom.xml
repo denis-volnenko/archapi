@@ -7,7 +7,7 @@
     <packaging>Server</packaging>  
     <name>postgresql-11-server</name>  
     <description>postgresql-11-server</description>  
-    <url>postgresql-11-server</url>  
+    <url>Postgresql11Server</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

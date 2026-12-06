@@ -4,7 +4,7 @@
 
 - **name**: bind-server
 - **description**: bind-server
-- **url**: bind-server
+- **url**: BindServer
 
 ## Project coordinates
 

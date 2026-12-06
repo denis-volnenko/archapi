@@ -4,7 +4,7 @@
 
 - **name**: haproxy-server
 - **description**: haproxy-server
-- **url**: haproxy-server
+- **url**: HaproxyServer
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: s3-server
 - **description**: s3-server
-- **url**: s3-server
+- **url**: S3Server
 
 ## Project coordinates
 
