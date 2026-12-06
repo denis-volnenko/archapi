@@ -1,0 +1,5 @@
+Container(task-service, "task-service", "", "", $tags = "selected")
+
+ContainerDb(task-database, "task-database", "", "", $tags = "selected")
+
+Rel(task-service, task-database, "")

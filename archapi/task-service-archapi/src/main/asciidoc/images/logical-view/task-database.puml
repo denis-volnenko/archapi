@@ -1,0 +1,5 @@
+@startuml
+!include ../base-library.puml
+HIDE_STEREOTYPE()
+ContainerDb(task-database, "task-database", "", "", $tags = "selected")
+@enduml
