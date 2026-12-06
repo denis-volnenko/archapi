@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>week</name>  
     <description>неделя</description>  
-    <url>week</url>  
+    <url>Week</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

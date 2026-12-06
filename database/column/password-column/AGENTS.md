@@ -4,7 +4,7 @@
 
 - **name**: password
 - **description**: пароль
-- **url**: password
+- **url**: Password
 
 ## Project coordinates
 

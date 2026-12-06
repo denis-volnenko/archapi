@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>version</name>  
     <description>версия</description>  
-    <url>version</url>  
+    <url>Version</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

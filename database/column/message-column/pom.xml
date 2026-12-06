@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>message</name>  
     <description>сообщение</description>  
-    <url>message</url>  
+    <url>Message</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

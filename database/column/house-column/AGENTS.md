@@ -4,7 +4,7 @@
 
 - **name**: house
 - **description**: dом
-- **url**: house
+- **url**: House
 
 ## Project coordinates
 

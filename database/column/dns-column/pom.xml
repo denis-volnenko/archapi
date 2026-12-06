@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>dns</name>  
     <description>система доменных имён</description>  
-    <url>dns</url>  
+    <url>Dns</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

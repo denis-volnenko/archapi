@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>number</name>  
     <description>число</description>  
-    <url>number</url>  
+    <url>Number</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

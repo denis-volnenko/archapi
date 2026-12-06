@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>height</name>  
     <description>рост</description>  
-    <url>height</url>  
+    <url>Height</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

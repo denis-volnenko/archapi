@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>volume</name>  
     <description>объем</description>  
-    <url>volume</url>  
+    <url>Volume</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

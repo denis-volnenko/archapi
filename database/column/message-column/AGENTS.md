@@ -4,7 +4,7 @@
 
 - **name**: message
 - **description**: сообщение
-- **url**: message
+- **url**: Message
 
 ## Project coordinates
 

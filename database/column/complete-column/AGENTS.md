@@ -4,7 +4,7 @@
 
 - **name**: complete
 - **description**: полностью
-- **url**: complete
+- **url**: Complete
 
 ## Project coordinates
 

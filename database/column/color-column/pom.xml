@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>color</name>  
     <description>цвет</description>  
-    <url>color</url>  
+    <url>Color</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

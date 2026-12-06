@@ -4,7 +4,7 @@
 
 - **name**: created
 - **description**: создан
-- **url**: created
+- **url**: Created
 
 ## Project coordinates
 

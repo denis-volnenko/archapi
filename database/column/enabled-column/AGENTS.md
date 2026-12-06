@@ -4,7 +4,7 @@
 
 - **name**: enabled
 - **description**: включён
-- **url**: enabled
+- **url**: Enabled
 
 ## Project coordinates
 

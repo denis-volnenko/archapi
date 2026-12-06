@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>age</name>  
     <description>возраст</description>  
-    <url>age</url>  
+    <url>Age</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

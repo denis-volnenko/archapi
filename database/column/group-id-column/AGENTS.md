@@ -4,7 +4,7 @@
 
 - **name**: group-id
 - **description**: идентификатор группы
-- **url**: group-id
+- **url**: GroupId
 
 ## Project coordinates
 

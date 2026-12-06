@@ -4,7 +4,7 @@
 
 - **name**: short_name
 - **description**: короткое имя
-- **url**: short_name
+- **url**: ShortName
 
 ## Project coordinates
 

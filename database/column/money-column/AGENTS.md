@@ -4,7 +4,7 @@
 
 - **name**: money
 - **description**: dеньги
-- **url**: money
+- **url**: Money
 
 ## Project coordinates
 

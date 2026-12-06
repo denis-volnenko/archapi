@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>accepted</name>  
     <description>принято</description>  
-    <url>accepted</url>  
+    <url>Accepted</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

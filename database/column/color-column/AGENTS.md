@@ -4,7 +4,7 @@
 
 - **name**: color
 - **description**: цвет
-- **url**: color
+- **url**: Color
 
 ## Project coordinates
 

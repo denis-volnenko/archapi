@@ -4,7 +4,7 @@
 
 - **name**: mounth
 - **description**: месяц
-- **url**: mounth
+- **url**: Mounth
 
 ## Project coordinates
 

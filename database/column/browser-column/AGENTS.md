@@ -4,7 +4,7 @@
 
 - **name**: browser
 - **description**: браузер
-- **url**: browser
+- **url**: Browser
 
 ## Project coordinates
 

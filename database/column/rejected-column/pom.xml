@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>rejected</name>  
     <description>отказано</description>  
-    <url>rejected</url>  
+    <url>Rejected</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

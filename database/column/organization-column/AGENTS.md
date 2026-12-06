@@ -4,7 +4,7 @@
 
 - **name**: organization
 - **description**: организация
-- **url**: organization
+- **url**: Organization
 
 ## Project coordinates
 

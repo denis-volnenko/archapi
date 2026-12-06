@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>pid</name>  
     <description>процесс</description>  
-    <url>pid</url>  
+    <url>Pid</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>locked</name>  
     <description>заблокирован</description>  
-    <url>locked</url>  
+    <url>Locked</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

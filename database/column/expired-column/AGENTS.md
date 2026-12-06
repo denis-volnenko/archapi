@@ -4,7 +4,7 @@
 
 - **name**: expired
 - **description**: истекший
-- **url**: expired
+- **url**: Expired
 
 ## Project coordinates
 

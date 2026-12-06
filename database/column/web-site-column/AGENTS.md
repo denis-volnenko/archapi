@@ -4,7 +4,7 @@
 
 - **name**: web_site
 - **description**: сайт
-- **url**: web-site
+- **url**: WebSite
 
 ## Project coordinates
 

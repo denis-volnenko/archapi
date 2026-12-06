@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>attribute</name>  
     <description>атрибут</description>  
-    <url>attribute</url>  
+    <url>Attribute</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

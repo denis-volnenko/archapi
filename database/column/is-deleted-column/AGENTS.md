@@ -4,7 +4,7 @@
 
 - **name**: is_deleted
 - **description**: удалён
-- **url**: is_deleted
+- **url**: IsDeleted
 
 ## Project coordinates
 

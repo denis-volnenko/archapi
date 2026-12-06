@@ -4,7 +4,7 @@
 
 - **name**: company
 - **description**: компания
-- **url**: company
+- **url**: Company
 
 ## Project coordinates
 

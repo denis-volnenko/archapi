@@ -4,7 +4,7 @@
 
 - **name**: unit
 - **description**: единица
-- **url**: unit
+- **url**: Unit
 
 ## Project coordinates
 

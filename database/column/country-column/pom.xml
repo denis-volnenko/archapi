@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>country</name>  
     <description>страна</description>  
-    <url>country</url>  
+    <url>Country</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

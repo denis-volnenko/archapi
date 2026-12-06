@@ -4,7 +4,7 @@
 
 - **name**: year
 - **description**: год
-- **url**: year
+- **url**: Year
 
 ## Project coordinates
 

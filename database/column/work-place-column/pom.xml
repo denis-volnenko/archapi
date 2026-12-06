@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>work-place</name>  
     <description>место работы</description>  
-    <url>work-place</url>  
+    <url>WorkPlace</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

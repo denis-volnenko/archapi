@@ -4,7 +4,7 @@
 
 - **name**: data
 - **description**: данные
-- **url**: data
+- **url**: Data
 
 ## Project coordinates
 

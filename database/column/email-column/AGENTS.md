@@ -4,7 +4,7 @@
 
 - **name**: email
 - **description**: pочта
-- **url**: email
+- **url**: Email
 
 ## Project coordinates
 

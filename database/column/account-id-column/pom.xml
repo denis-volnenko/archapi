@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>account_id</name>  
     <description>идентификатор аккаунта</description>  
-    <url>account_id</url>  
+    <url>AccountId</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

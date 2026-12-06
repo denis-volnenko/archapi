@@ -4,7 +4,7 @@
 
 - **name**: vocabulary
 - **description**: slovar
-- **url**: vocabulary
+- **url**: Vocabulary
 
 ## Project coordinates
 

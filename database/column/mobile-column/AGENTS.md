@@ -4,7 +4,7 @@
 
 - **name**: mobile
 - **description**: mобильный
-- **url**: mobile
+- **url**: Mobile
 
 ## Project coordinates
 

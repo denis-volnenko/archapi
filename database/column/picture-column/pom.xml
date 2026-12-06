@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>picture</name>  
     <description>фотография</description>  
-    <url>picture</url>  
+    <url>Picture</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>domain</name>  
     <description>dомен</description>  
-    <url>domain</url>  
+    <url>Domain</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

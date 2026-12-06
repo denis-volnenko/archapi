@@ -4,7 +4,7 @@
 
 - **name**: order
 - **description**: заказ
-- **url**: order
+- **url**: Order
 
 ## Project coordinates
 

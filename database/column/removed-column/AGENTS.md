@@ -4,7 +4,7 @@
 
 - **name**: removed
 - **description**: удалено
-- **url**: removed
+- **url**: Removed
 
 ## Project coordinates
 

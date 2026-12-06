@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>mobile</name>  
     <description>mобильный</description>  
-    <url>mobile</url>  
+    <url>Mobile</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>started</name>  
     <description>запущен</description>  
-    <url>started</url>  
+    <url>Started</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

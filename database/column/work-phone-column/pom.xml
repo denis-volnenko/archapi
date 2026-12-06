@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>work_phone</name>  
     <description>рабочий телефон</description>  
-    <url>work-phone</url>  
+    <url>WorkPhone</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

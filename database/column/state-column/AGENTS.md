@@ -4,7 +4,7 @@
 
 - **name**: state
 - **description**: статус
-- **url**: state
+- **url**: State
 
 ## Project coordinates
 

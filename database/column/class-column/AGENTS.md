@@ -4,7 +4,7 @@
 
 - **name**: class
 - **description**: класс
-- **url**: class
+- **url**: Class
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: system
 - **description**: система
-- **url**: system
+- **url**: System
 
 ## Project coordinates
 

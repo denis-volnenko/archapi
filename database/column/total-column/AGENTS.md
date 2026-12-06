@@ -4,7 +4,7 @@
 
 - **name**: total
 - **description**: сумма
-- **url**: total
+- **url**: Total
 
 ## Project coordinates
 

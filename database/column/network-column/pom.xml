@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>network</name>  
     <description>сеть</description>  
-    <url>network</url>  
+    <url>Network</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

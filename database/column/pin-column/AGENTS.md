@@ -4,7 +4,7 @@
 
 - **name**: pin
 - **description**: пин
-- **url**: pin
+- **url**: Pin
 
 ## Project coordinates
 

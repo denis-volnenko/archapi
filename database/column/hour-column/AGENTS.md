@@ -4,7 +4,7 @@
 
 - **name**: hour
 - **description**: час
-- **url**: hour
+- **url**: Hour
 
 ## Project coordinates
 

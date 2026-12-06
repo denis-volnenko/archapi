@@ -9,7 +9,7 @@
     <packaging>Column</packaging>
     <name>path</name>
     <description>путь</description>
-    <url>path</url>
+    <url>Path</url>
     <developers>
         <developer>
             <id>volnenko</id>

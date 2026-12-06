@@ -4,7 +4,7 @@
 
 - **name**: type
 - **description**: тип
-- **url**: type
+- **url**: Type
 
 ## Project coordinates
 

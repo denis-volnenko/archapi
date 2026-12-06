@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>home_phone</name>  
     <description>домашний телефон</description>  
-    <url>home-phone</url>  
+    <url>HomePhone</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

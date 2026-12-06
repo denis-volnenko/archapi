@@ -4,7 +4,7 @@
 
 - **name**: gender
 - **description**: пол
-- **url**: gender
+- **url**: Gender
 
 ## Project coordinates
 

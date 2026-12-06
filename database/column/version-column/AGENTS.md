@@ -4,7 +4,7 @@
 
 - **name**: version
 - **description**: версия
-- **url**: version
+- **url**: Version
 
 ## Project coordinates
 

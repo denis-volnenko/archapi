@@ -4,7 +4,7 @@
 
 - **name**: folder
 - **description**: папка
-- **url**: folder
+- **url**: Folder
 
 ## Project coordinates
 

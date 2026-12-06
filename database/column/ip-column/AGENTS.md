@@ -4,7 +4,7 @@
 
 - **name**: ip
 - **description**: ip
-- **url**: ip
+- **url**: Ip
 
 ## Project coordinates
 

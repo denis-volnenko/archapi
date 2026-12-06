@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>menu</name>  
     <description>меню</description>  
-    <url>menu</url>  
+    <url>Menu</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

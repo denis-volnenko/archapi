@@ -4,7 +4,7 @@
 
 - **name**: pid
 - **description**: процесс
-- **url**: pid
+- **url**: Pid
 
 ## Project coordinates
 

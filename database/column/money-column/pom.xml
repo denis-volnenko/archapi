@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>money</name>  
     <description>dеньги</description>  
-    <url>money</url>  
+    <url>Money</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

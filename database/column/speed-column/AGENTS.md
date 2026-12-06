@@ -4,7 +4,7 @@
 
 - **name**: speed
 - **description**: скорость
-- **url**: speed
+- **url**: Speed
 
 ## Project coordinates
 

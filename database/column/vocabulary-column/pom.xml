@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>vocabulary</name>  
     <description>slovar</description>  
-    <url>vocabulary</url>  
+    <url>Vocabulary</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

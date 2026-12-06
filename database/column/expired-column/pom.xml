@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>expired</name>  
     <description>истекший</description>  
-    <url>expired</url>  
+    <url>Expired</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

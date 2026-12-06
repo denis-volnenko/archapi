@@ -4,7 +4,7 @@
 
 - **name**: price
 - **description**: цена
-- **url**: price
+- **url**: Price
 
 ## Project coordinates
 

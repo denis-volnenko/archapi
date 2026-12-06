@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>year</name>  
     <description>год</description>  
-    <url>year</url>  
+    <url>Year</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

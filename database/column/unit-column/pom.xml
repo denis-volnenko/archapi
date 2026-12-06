@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>unit</name>  
     <description>единица</description>  
-    <url>unit</url>  
+    <url>Unit</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

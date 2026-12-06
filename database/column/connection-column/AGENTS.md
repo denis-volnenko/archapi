@@ -4,7 +4,7 @@
 
 - **name**: connection
 - **description**: подключение
-- **url**: connection
+- **url**: Connection
 
 ## Project coordinates
 

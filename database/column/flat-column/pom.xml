@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>flat</name>  
     <description>квартира</description>  
-    <url>flat</url>  
+    <url>Flat</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

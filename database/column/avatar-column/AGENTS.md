@@ -4,7 +4,7 @@
 
 - **name**: avatar
 - **description**: аватар
-- **url**: avatar
+- **url**: Avatar
 
 ## Project coordinates
 

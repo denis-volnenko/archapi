@@ -4,7 +4,7 @@
 
 - **name**: document
 - **description**: документ
-- **url**: document
+- **url**: Document
 
 ## Project coordinates
 

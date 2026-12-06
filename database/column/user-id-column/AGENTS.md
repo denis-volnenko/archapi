@@ -4,7 +4,7 @@
 
 - **name**: user_id
 - **description**: идентификатор пользователя
-- **url**: user_id
+- **url**: UserId
 
 ## Project coordinates
 

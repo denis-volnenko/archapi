@@ -4,7 +4,7 @@
 
 - **name**: work-place
 - **description**: место работы
-- **url**: work-place
+- **url**: WorkPlace
 
 ## Project coordinates
 

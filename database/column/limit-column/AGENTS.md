@@ -4,7 +4,7 @@
 
 - **name**: limit
 - **description**: лимит
-- **url**: limit
+- **url**: Limit
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: postcode
 - **description**: почтовый индекс
-- **url**: postcode
+- **url**: Postcode
 
 ## Project coordinates
 

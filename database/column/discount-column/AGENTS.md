@@ -4,7 +4,7 @@
 
 - **name**: discount
 - **description**: скидка
-- **url**: discount
+- **url**: Discount
 
 ## Project coordinates
 

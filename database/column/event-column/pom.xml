@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>event</name>  
     <description>событие</description>  
-    <url>event</url>  
+    <url>Event</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

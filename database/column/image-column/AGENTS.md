@@ -4,7 +4,7 @@
 
 - **name**: image
 - **description**: изображение
-- **url**: image
+- **url**: Image
 
 ## Project coordinates
 

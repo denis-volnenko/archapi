@@ -4,7 +4,7 @@
 
 - **name**: order_index
 - **description**: индекс заказа
-- **url**: order_index
+- **url**: OrderIndex
 
 ## Project coordinates
 

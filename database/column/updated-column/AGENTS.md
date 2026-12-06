@@ -4,7 +4,7 @@
 
 - **name**: updated
 - **description**: обновлено
-- **url**: updated
+- **url**: Updated
 
 ## Project coordinates
 

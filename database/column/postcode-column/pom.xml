@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>postcode</name>  
     <description>почтовый индекс</description>  
-    <url>postcode</url>  
+    <url>Postcode</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

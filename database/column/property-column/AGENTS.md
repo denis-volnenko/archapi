@@ -4,7 +4,7 @@
 
 - **name**: property
 - **description**: свойство
-- **url**: property
+- **url**: Property
 
 ## Project coordinates
 

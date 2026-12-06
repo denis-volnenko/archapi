@@ -4,7 +4,7 @@
 
 - **name**: number
 - **description**: число
-- **url**: number
+- **url**: Number
 
 ## Project coordinates
 

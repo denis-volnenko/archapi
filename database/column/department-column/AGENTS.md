@@ -4,7 +4,7 @@
 
 - **name**: department
 - **description**: otdel
-- **url**: department
+- **url**: Department
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: rejected
 - **description**: отказано
-- **url**: rejected
+- **url**: Rejected
 
 ## Project coordinates
 

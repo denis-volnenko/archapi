@@ -4,7 +4,7 @@
 
 - **name**: field
 - **description**: поле
-- **url**: field
+- **url**: Field
 
 ## Project coordinates
 

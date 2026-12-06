@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>stage</name>  
     <description>etap</description>  
-    <url>stage</url>  
+    <url>Stage</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

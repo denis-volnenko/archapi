@@ -4,7 +4,7 @@
 
 - **name**: group
 - **description**: группа
-- **url**: group
+- **url**: Group
 
 ## Project coordinates
 

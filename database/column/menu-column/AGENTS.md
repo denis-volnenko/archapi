@@ -4,7 +4,7 @@
 
 - **name**: menu
 - **description**: меню
-- **url**: menu
+- **url**: Menu
 
 ## Project coordinates
 

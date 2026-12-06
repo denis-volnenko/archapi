@@ -4,7 +4,7 @@
 
 - **name**: size
 - **description**: размер
-- **url**: size
+- **url**: Size
 
 ## Project coordinates
 

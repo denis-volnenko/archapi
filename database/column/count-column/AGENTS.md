@@ -4,7 +4,7 @@
 
 - **name**: count
 - **description**: количество
-- **url**: count
+- **url**: Count
 
 ## Project coordinates
 

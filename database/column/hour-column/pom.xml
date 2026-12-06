@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>hour</name>  
     <description>час</description>  
-    <url>hour</url>  
+    <url>Hour</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

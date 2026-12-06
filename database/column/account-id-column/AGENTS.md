@@ -4,7 +4,7 @@
 
 - **name**: account_id
 - **description**: идентификатор аккаунта
-- **url**: account_id
+- **url**: AccountId
 
 ## Project coordinates
 

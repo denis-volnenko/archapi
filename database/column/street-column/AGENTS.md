@@ -4,7 +4,7 @@
 
 - **name**: street
 - **description**: улица
-- **url**: street
+- **url**: Street
 
 ## Project coordinates
 

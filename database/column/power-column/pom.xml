@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>power</name>  
     <description>mощность</description>  
-    <url>power</url>  
+    <url>Power</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

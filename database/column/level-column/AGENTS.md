@@ -4,7 +4,7 @@
 
 - **name**: level
 - **description**: uroven
-- **url**: level
+- **url**: Level
 
 ## Project coordinates
 

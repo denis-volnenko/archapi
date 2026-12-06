@@ -4,7 +4,7 @@
 
 - **name**: weight
 - **description**: вес
-- **url**: weight
+- **url**: Weight
 
 ## Project coordinates
 

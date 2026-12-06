@@ -4,7 +4,7 @@
 
 - **name**: position
 - **description**: должность
-- **url**: position
+- **url**: Position
 
 ## Project coordinates
 

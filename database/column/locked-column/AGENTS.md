@@ -4,7 +4,7 @@
 
 - **name**: locked
 - **description**: заблокирован
-- **url**: locked
+- **url**: Locked
 
 ## Project coordinates
 

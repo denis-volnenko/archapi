@@ -4,7 +4,7 @@
 
 - **name**: stage
 - **description**: etap
-- **url**: stage
+- **url**: Stage
 
 ## Project coordinates
 

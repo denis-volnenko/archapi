@@ -4,7 +4,7 @@
 
 - **name**: shop
 - **description**: магазин
-- **url**: shop
+- **url**: Shop
 
 ## Project coordinates
 

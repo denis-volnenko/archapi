@@ -4,7 +4,7 @@
 
 - **name**: finished
 - **description**: zavershen
-- **url**: finished
+- **url**: Finished
 
 ## Project coordinates
 

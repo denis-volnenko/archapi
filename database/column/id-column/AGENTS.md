@@ -4,7 +4,7 @@
 
 - **name**: id
 - **description**: idентификатор
-- **url**: id
+- **url**: Id
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: home_phone
 - **description**: домашний телефон
-- **url**: home-phone
+- **url**: HomePhone
 
 ## Project coordinates
 

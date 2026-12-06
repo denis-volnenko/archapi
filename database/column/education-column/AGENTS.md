@@ -4,7 +4,7 @@
 
 - **name**: education
 - **description**: образование
-- **url**: education
+- **url**: Education
 
 ## Project coordinates
 

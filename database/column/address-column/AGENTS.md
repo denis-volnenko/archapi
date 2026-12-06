@@ -4,7 +4,7 @@
 
 - **name**: address
 - **description**: адрес
-- **url**: address
+- **url**: Address
 
 ## Project coordinates
 

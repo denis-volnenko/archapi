@@ -4,7 +4,7 @@
 
 - **name**: filename
 - **description**: имя файла
-- **url**: filename
+- **url**: Filename
 
 ## Project coordinates
 

@@ -4,7 +4,7 @@
 
 - **name**: week
 - **description**: неделя
-- **url**: week
+- **url**: Week
 
 ## Project coordinates
 

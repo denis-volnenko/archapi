@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>company</name>  
     <description>компания</description>  
-    <url>company</url>  
+    <url>Company</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

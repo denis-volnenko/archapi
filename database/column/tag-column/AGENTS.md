@@ -4,7 +4,7 @@
 
 - **name**: tag
 - **description**: тег
-- **url**: tag
+- **url**: Tag
 
 ## Project coordinates
 

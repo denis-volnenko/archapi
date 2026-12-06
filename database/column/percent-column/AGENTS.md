@@ -4,7 +4,7 @@
 
 - **name**: percent
 - **description**: процент
-- **url**: percent
+- **url**: Percent
 
 ## Project coordinates
 

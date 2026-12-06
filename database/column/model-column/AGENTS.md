@@ -4,7 +4,7 @@
 
 - **name**: model
 - **description**: mодель
-- **url**: model
+- **url**: Model
 
 ## Project coordinates
 

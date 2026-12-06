@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>full_name</name>  
     <description>полное имя</description>  
-    <url>full_name</url>  
+    <url>FullName</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

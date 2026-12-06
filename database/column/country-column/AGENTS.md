@@ -4,7 +4,7 @@
 
 - **name**: country
 - **description**: страна
-- **url**: country
+- **url**: Country
 
 ## Project coordinates
 

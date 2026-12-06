@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>date</name>  
     <description>дата</description>  
-    <url>date</url>  
+    <url>Date</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

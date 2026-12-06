@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>login</name>  
     <description>логин</description>  
-    <url>login</url>  
+    <url>Login</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -4,7 +4,7 @@
 
 - **name**: day
 - **description**: dень
-- **url**: day
+- **url**: Day
 
 ## Project coordinates
 

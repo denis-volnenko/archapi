@@ -4,7 +4,7 @@
 
 - **name**: accepted
 - **description**: принято
-- **url**: accepted
+- **url**: Accepted
 
 ## Project coordinates
 

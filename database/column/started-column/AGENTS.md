@@ -4,7 +4,7 @@
 
 - **name**: started
 - **description**: запущен
-- **url**: started
+- **url**: Started
 
 ## Project coordinates
 

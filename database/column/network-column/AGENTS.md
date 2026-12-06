@@ -4,7 +4,7 @@
 
 - **name**: network
 - **description**: сеть
-- **url**: network
+- **url**: Network
 
 ## Project coordinates
 

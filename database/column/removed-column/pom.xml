@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>removed</name>  
     <description>удалено</description>  
-    <url>removed</url>  
+    <url>Removed</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

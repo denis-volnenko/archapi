@@ -4,7 +4,7 @@
 
 - **name**: owner
 - **description**: владелец
-- **url**: owner
+- **url**: Owner
 
 ## Project coordinates
 

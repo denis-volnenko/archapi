@@ -4,7 +4,7 @@
 
 - **name**: event
 - **description**: событие
-- **url**: event
+- **url**: Event
 
 ## Project coordinates
 

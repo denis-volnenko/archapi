@@ -4,7 +4,7 @@
 
 - **name**: attribute
 - **description**: атрибут
-- **url**: attribute
+- **url**: Attribute
 
 ## Project coordinates
 

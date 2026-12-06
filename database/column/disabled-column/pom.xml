@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>disabled</name>  
     <description>отключён</description>  
-    <url>disabled</url>  
+    <url>Disabled</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

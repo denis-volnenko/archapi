@@ -4,7 +4,7 @@
 
 - **name**: login
 - **description**: логин
-- **url**: login
+- **url**: Login
 
 ## Project coordinates
 

@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>file</name>  
     <description>файл</description>  
-    <url>file</url>  
+    <url>File</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

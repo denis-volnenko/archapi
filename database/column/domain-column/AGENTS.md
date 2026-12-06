@@ -4,7 +4,7 @@
 
 - **name**: domain
 - **description**: dомен
-- **url**: domain
+- **url**: Domain
 
 ## Project coordinates
 

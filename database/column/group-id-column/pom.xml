@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>group-id</name>  
     <description>идентификатор группы</description>  
-    <url>group-id</url>  
+    <url>GroupId</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

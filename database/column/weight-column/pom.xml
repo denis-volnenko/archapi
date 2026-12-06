@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>weight</name>  
     <description>вес</description>  
-    <url>weight</url>  
+    <url>Weight</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

@@ -4,7 +4,7 @@
 
 - **name**: dns
 - **description**: система доменных имён
-- **url**: dns
+- **url**: Dns
 
 ## Project coordinates
 

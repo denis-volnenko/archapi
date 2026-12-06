@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>browser</name>  
     <description>браузер</description>  
-    <url>browser</url>  
+    <url>Browser</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

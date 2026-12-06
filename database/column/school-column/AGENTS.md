@@ -4,7 +4,7 @@
 
 - **name**: school
 - **description**: школа
-- **url**: school
+- **url**: School
 
 ## Project coordinates
 

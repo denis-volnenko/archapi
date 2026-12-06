@@ -4,7 +4,7 @@
 
 - **name**: flat
 - **description**: квартира
-- **url**: flat
+- **url**: Flat
 
 ## Project coordinates
 

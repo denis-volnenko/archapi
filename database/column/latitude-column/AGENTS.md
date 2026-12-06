@@ -4,7 +4,7 @@
 
 - **name**: latitude
 - **description**: shirota
-- **url**: latitude
+- **url**: Latitude
 
 ## Project coordinates
 

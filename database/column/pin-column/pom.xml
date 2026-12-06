@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>pin</name>  
     <description>пин</description>  
-    <url>pin</url>  
+    <url>Pin</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

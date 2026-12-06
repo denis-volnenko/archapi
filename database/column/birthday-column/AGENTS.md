@@ -4,7 +4,7 @@
 
 - **name**: birthday
 - **description**: dата рождения
-- **url**: birthday
+- **url**: Birthday
 
 ## Project coordinates
 

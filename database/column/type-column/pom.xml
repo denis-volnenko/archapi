@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>type</name>  
     <description>тип</description>  
-    <url>type</url>  
+    <url>Type</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  

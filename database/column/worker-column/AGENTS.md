@@ -4,7 +4,7 @@
 
 - **name**: worker
 - **description**: rabochiy
-- **url**: worker
+- **url**: Worker
 
 ## Project coordinates
 

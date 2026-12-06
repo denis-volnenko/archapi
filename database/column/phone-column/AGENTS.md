@@ -4,7 +4,7 @@
 
 - **name**: phone
 - **description**: телефон
-- **url**: phone
+- **url**: Phone
 
 ## Project coordinates
 

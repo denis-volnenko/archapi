@@ -4,7 +4,7 @@
 
 - **name**: order_id
 - **description**: номер заказа
-- **url**: order_id
+- **url**: OrderId
 
 ## Project coordinates
 

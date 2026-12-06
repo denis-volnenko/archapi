@@ -7,7 +7,7 @@
     <packaging>Column</packaging>  
     <name>field</name>  
     <description>поле</description>  
-    <url>field</url>  
+    <url>Field</url>  
     <developers> 
         <developer> 
             <id>volnenko</id>  
