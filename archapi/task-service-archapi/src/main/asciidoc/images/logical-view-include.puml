@@ -1,5 +1,7 @@
-Container(task-service, "task-service", "", "", $tags = "selected")
+Container(TaskService, "task-service", "", "", $tags = "selected")
 
-ContainerDb(task-database, "task-database", "", "", $tags = "selected")
+Container(UserService, "user-service", "", "", $tags = "selected")
 
-Rel(task-service, task-database, "")
+ContainerDb(TaskDatabase, "task-database", "", "", $tags = "selected")
+
+Rel(TaskService, TaskDatabase, "")
