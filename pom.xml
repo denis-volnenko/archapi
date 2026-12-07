@@ -16,7 +16,8 @@
         <module>database</module>  
         <module>service</module>  
         <module>server</module>  
-        <module>vocabulary</module> 
+        <module>framework</module>
+        <module>vocabulary</module>
     </modules>  
     <build> 
         <plugins> 
