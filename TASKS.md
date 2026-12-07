@@ -17,6 +17,20 @@
 
 ## Бэклог
 
+- Добавить всем модулям service зависимость от java-language, spring-boot-framework
+- Создай модуль php-1-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-2-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-3-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-4-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-5-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-7-language в модуле language/php аналогично другим модулям.
+- Создай модуль php-8-language в модуле language/php аналогично другим модулям.
+- Создай модуль go-language в модуле language/go аналогично другим модулям.
+- Создай модуль java-script-language в модуле language/java-script аналогично другим модулям.
+- Создай модуль type-script-language в модуле language/type-script аналогично другим модулям.
+- Создай модуль sql-language в модуле language/sql аналогично другим модулям.
+- Создай модуль bash-language в модуле language/bash аналогично другим модулям.
+
 ## Готово
 
 + Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 5», url JavaEe5Framework, mvn clean install — BUILD SUCCESS.
