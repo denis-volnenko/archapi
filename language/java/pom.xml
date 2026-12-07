@@ -12,9 +12,29 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
-    <modules> 
-        <module>java-8-language</module> 
-    </modules>  
+    <modules>
+        <module>java-8-language</module>
+        <module>java-9-language</module>
+        <module>java-10-language</module>
+        <module>java-11-language</module>
+        <module>java-12-language</module>
+        <module>java-13-language</module>
+        <module>java-14-language</module>
+        <module>java-15-language</module>
+        <module>java-16-language</module>
+        <module>java-17-language</module>
+        <module>java-18-language</module>
+        <module>java-19-language</module>
+        <module>java-20-language</module>
+        <module>java-21-language</module>
+        <module>java-22-language</module>
+        <module>java-23-language</module>
+        <module>java-24-language</module>
+        <module>java-25-language</module>
+        <module>java-26-language</module>
+        <module>java-27-language</module>
+        <module>java-language</module>
+    </modules>
     <build> 
         <plugins> 
             <plugin> 

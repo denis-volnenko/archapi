@@ -12,9 +12,17 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
-    <modules> 
-        <module>java-ee-framework</module> 
-    </modules>  
+    <modules>
+        <module>java-ee-5-framework</module>
+        <module>java-ee-6-framework</module>
+        <module>java-ee-7-framework</module>
+        <module>java-ee-framework</module>
+        <module>spring-3-framework</module>
+        <module>spring-5-framework</module>
+        <module>spring-6-framework</module>
+        <module>spring-boot-framework</module>
+        <module>spring-framework</module>
+    </modules>
     <build> 
         <plugins> 
             <plugin> 

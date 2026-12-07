@@ -17,36 +17,36 @@
 
 ## Бэклог
 
-- Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль java-ee-6-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль java-ee-7-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль spring-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль spring-3-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль spring-5-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль spring-6-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль spring-boot-framework в модуле framework/java аналогично другим модулям.
-- Создай модуль java-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-9-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-10-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-11-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-12-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-13-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-14-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-15-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-16-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-17-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-18-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-19-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-20-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-21-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-22-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-23-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-24-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-25-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-26-language в модуле language/java аналогично другим модулям.
-- Создай модуль java-27-language в модуле language/java аналогично другим модулям.
-
 ## Готово
+
++ Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 5», url JavaEe5Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-ee-6-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-6-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 6», url JavaEe6Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-ee-7-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-7-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 7», url JavaEe7Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль spring-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/spring-framework, добавлен в framework/java/pom.xml, description «Фреймворк Spring», url SpringFramework, mvn clean install — BUILD SUCCESS.
++ Создай модуль spring-3-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/spring-3-framework, добавлен в framework/java/pom.xml, description «Фреймворк Spring 3», url Spring3Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль spring-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/spring-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Spring 5», url Spring5Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль spring-6-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/spring-6-framework, добавлен в framework/java/pom.xml, description «Фреймворк Spring 6», url Spring6Framework, mvn clean install — BUILD SUCCESS.
++ Создай модуль spring-boot-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/spring-boot-framework, добавлен в framework/java/pom.xml, description «Фреймворк Spring Boot», url SpringBootFramework, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-language, добавлен в language/java/pom.xml, description «Язык Java», url JavaLanguage, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-9-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-9-language, добавлен в language/java/pom.xml, description «Язык Java 9», url Java9Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-10-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-10-language, добавлен в language/java/pom.xml, description «Язык Java 10», url Java10Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-11-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-11-language, добавлен в language/java/pom.xml, description «Язык Java 11», url Java11Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-12-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-12-language, добавлен в language/java/pom.xml, description «Язык Java 12», url Java12Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-13-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-13-language, добавлен в language/java/pom.xml, description «Язык Java 13», url Java13Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-14-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-14-language, добавлен в language/java/pom.xml, description «Язык Java 14», url Java14Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-15-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-15-language, добавлен в language/java/pom.xml, description «Язык Java 15», url Java15Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-16-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-16-language, добавлен в language/java/pom.xml, description «Язык Java 16», url Java16Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-17-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-17-language, добавлен в language/java/pom.xml, description «Язык Java 17», url Java17Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-18-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-18-language, добавлен в language/java/pom.xml, description «Язык Java 18», url Java18Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-19-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-19-language, добавлен в language/java/pom.xml, description «Язык Java 19», url Java19Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-20-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-20-language, добавлен в language/java/pom.xml, description «Язык Java 20», url Java20Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-21-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-21-language, добавлен в language/java/pom.xml, description «Язык Java 21», url Java21Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-22-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-22-language, добавлен в language/java/pom.xml, description «Язык Java 22», url Java22Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-23-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-23-language, добавлен в language/java/pom.xml, description «Язык Java 23», url Java23Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-24-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-24-language, добавлен в language/java/pom.xml, description «Язык Java 24», url Java24Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-25-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-25-language, добавлен в language/java/pom.xml, description «Язык Java 25», url Java25Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-26-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-26-language, добавлен в language/java/pom.xml, description «Язык Java 26», url Java26Language, mvn clean install — BUILD SUCCESS.
++ Создай модуль java-27-language в модуле language/java аналогично другим модулям. — создан модуль language/java/java-27-language, добавлен в language/java/pom.xml, description «Язык Java 27», url Java27Language, mvn clean install — BUILD SUCCESS.
 
 + Создай модуль frontend-service в модуле service аналогично другим модулям. — создан модуль service/frontend-service (pom.xml, AGENTS.md, скрипты), добавлен в service/pom.xml, description «Сервис фронтенда», url FrontendService, mvn clean install — BUILD SUCCESS.
 + Создай модуль backend-service в модуле service аналогично другим модулям. — создан модуль service/backend-service, добавлен в service/pom.xml, description «Сервис бэкенда», url BackendService, mvn clean install — BUILD SUCCESS.
