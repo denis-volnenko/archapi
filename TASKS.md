@@ -17,14 +17,34 @@
 
 ## Бэклог
 
-+ Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль java-ee-6-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль java-ee-7-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль spring-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль spring-3-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль spring-5-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль spring-6-framework в модуле framework/java аналогично другим модулям.
-+ Создай модуль spring-boot-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль java-ee-6-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль java-ee-7-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль spring-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль spring-3-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль spring-5-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль spring-6-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль spring-boot-framework в модуле framework/java аналогично другим модулям.
+- Создай модуль java-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-9-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-10-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-11-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-12-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-13-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-14-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-15-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-16-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-17-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-18-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-19-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-20-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-21-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-22-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-23-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-24-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-25-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-26-language в модуле language/java аналогично другим модулям.
+- Создай модуль java-27-language в модуле language/java аналогично другим модулям.
 
 ## Готово
 
