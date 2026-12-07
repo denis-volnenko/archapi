@@ -17,12 +17,14 @@
 
 ## Бэклог
 
-- Создай модуль frontend-service в модуле service аналогично другим модулям.
-- Создай модуль backend-service в модуле service аналогично другим модулям.
-- Создай модуль gateway-service в модуле service аналогично другим модулям.
-- Создай модуль gitlab-server в модуле server/file аналогично другим модулям.
-- Создай модуль registry-server в модуле server/file аналогично другим модулям.
-- Создай модуль grafana-server в модуле server/monitoring аналогично другим модулям.
-- Создай модуль arcgocd-server в модуле server/cicd аналогично другим модулям.
-
 ## Готово
+
++ Создай модуль frontend-service в модуле service аналогично другим модулям. — создан модуль service/frontend-service (pom.xml, AGENTS.md, скрипты), добавлен в service/pom.xml, description «Сервис фронтенда», url FrontendService, mvn clean install — BUILD SUCCESS.
++ Создай модуль backend-service в модуле service аналогично другим модулям. — создан модуль service/backend-service, добавлен в service/pom.xml, description «Сервис бэкенда», url BackendService, mvn clean install — BUILD SUCCESS.
++ Создай модуль gateway-service в модуле service аналогично другим модулям. — создан модуль service/gateway-service, добавлен в service/pom.xml, description «Сервис шлюза», url GatewayService, mvn clean install — BUILD SUCCESS.
++ Создай модуль gitlab-server в модуле server/file аналогично другим модулям. — создан модуль server/file/gitlab-server, добавлен в server/file/pom.xml, description «Сервер GitLab», url GitlabServer, mvn clean install — BUILD SUCCESS.
++ Создай модуль jira-server в модуле server/collaboration аналогично другим модулям. — создан агрегатор server/collaboration и модуль server/collaboration/jira-server, добавлены в server/pom.xml и server/collaboration/pom.xml, description «Сервер Jira», url JiraServer, mvn clean install — BUILD SUCCESS.
++ Создай модуль confluence-server в модуле server/collaboration аналогично другим модулям. — создан модуль server/collaboration/confluence-server, добавлен в server/collaboration/pom.xml, description «Сервер Confluence», url ConfluenceServer, mvn clean install — BUILD SUCCESS.
++ Создай модуль registry-server в модуле server/file аналогично другим модулям. — создан модуль server/file/registry-server, добавлен в server/file/pom.xml, description «Сервер реестра», url RegistryServer, mvn clean install — BUILD SUCCESS.
++ Создай модуль grafana-server в модуле server/monitoring аналогично другим модулям. — создан агрегатор server/monitoring и модуль server/monitoring/grafana-server, добавлены в server/pom.xml и server/monitoring/pom.xml, description «Сервер Grafana», url GrafanaServer, mvn clean install — BUILD SUCCESS.
++ Создай модуль arcgocd-server в модуле server/cicd аналогично другим модулям. — создан модуль server/cicd/arcgocd-server, добавлен в server/cicd/pom.xml, description «Сервер ArgoCD», url ArcgocdServer, mvn clean install — BUILD SUCCESS.

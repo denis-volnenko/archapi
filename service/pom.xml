@@ -14,8 +14,11 @@
     </developers>  
     <modules> 
         <module>auth-service</module>  
+        <module>backend-service</module>  
         <module>crud-service</module>  
         <module>file-service</module>  
+        <module>frontend-service</module>  
+        <module>gateway-service</module>  
         <module>lms-service</module>  
         <module>notification-service</module>  
         <module>order-service</module>  

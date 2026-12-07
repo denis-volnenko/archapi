@@ -15,9 +15,11 @@
     <modules> 
         <module>garage-server</module>  
         <module>git-server</module>  
+        <module>gitlab-server</module>  
         <module>ldap-server</module>  
         <module>minio-server</module>  
         <module>nfs-server</module>  
+        <module>registry-server</module>  
         <module>s3-server</module>  
         <module>samba-server</module> 
     </modules>  

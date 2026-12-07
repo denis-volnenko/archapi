@@ -16,12 +16,14 @@
         <module>application</module>  
         <module>balancer</module>  
         <module>cicd</module>  
+        <module>collaboration</module>  
         <module>database</module>  
         <module>dns</module>  
         <module>file</module>  
         <module>llm</module>  
         <module>mail</module>  
         <module>message</module>  
+        <module>monitoring</module>  
         <module>web</module> 
     </modules>  
     <build> 
