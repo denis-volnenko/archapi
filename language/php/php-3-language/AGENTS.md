@@ -1,0 +1,55 @@
+# php-3-language
+
+## Project info
+
+- **name**: php-3-language
+- **description**: Язык PHP 3
+- **url**: Php3Language
+
+## Project coordinates
+
+- **groupId**: `ru.volnenko.archapi.language.php`
+- **artifactId**: `php-3-language`
+- **version**: `1.0.0`
+- **packaging**: `Language`
+
+## Technology stack
+
+- **Java 8**
+- **Maven 3**
+- **ArchApi**
+- **AsciiDoc**
+- **MarkDown**
+- **PlantUML**
+
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.language.php</groupId>
+    <artifactId>php-3-language</artifactId>
+    <version>1.0.0</version>
+    <type>Language</type>
+    <scope>compile</scope>
+</dependency>
+````
+
+## Maven commands
+
+### build maven project
+
+````
+mvn clean install
+````
+
+### reformat maven project
+
+````
+mvn archapi-asciidoc:reformat -f pom.xml
+````
+
+### refresh generated archdoc
+
+````
+mvn archapi-asciidoc:generate -f pom.xml
+````

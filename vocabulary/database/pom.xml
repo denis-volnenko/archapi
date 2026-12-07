@@ -12,6 +12,9 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
+    <modules>
+        <module>rdbms-vocabulary</module>
+    </modules>
     <build> 
         <plugins> 
             <plugin> 

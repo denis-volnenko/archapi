@@ -14,6 +14,10 @@
     </developers>
     <modules>
         <module>dns-vocabulary</module>
+        <module>gslb-vocabulary</module>
+        <module>ip-vocabulary</module>
+        <module>lan-vocabulary</module>
+        <module>wan-vocabulary</module>
     </modules>
     <build> 
         <plugins> 

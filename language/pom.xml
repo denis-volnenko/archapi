@@ -12,9 +12,15 @@
             <email>denis@volnenko.ru</email> 
         </developer> 
     </developers>  
-    <modules> 
-        <module>java</module> 
-    </modules>  
+    <modules>
+        <module>bash</module>
+        <module>go</module>
+        <module>java</module>
+        <module>java-script</module>
+        <module>php</module>
+        <module>sql</module>
+        <module>type-script</module>
+    </modules>
     <build> 
         <plugins> 
             <plugin> 
