@@ -17,6 +17,15 @@
 
 ## Бэклог
 
++ Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль java-ee-6-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль java-ee-7-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль spring-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль spring-3-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль spring-5-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль spring-6-framework в модуле framework/java аналогично другим модулям.
++ Создай модуль spring-boot-framework в модуле framework/java аналогично другим модулям.
+
 ## Готово
 
 + Создай модуль frontend-service в модуле service аналогично другим модулям. — создан модуль service/frontend-service (pom.xml, AGENTS.md, скрипты), добавлен в service/pom.xml, description «Сервис фронтенда», url FrontendService, mvn clean install — BUILD SUCCESS.

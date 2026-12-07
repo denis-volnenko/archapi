@@ -11,7 +11,7 @@
 - **groupId**: `ru.volnenko.archapi.framework.java`
 - **artifactId**: `java-ee-framework`
 - **version**: `1.0.0`
-- **packaging**: `Server`
+- **packaging**: `Framework`
 
 ## Technology stack
 
@@ -29,7 +29,7 @@
     <groupId>ru.volnenko.archapi.framework.java</groupId>
     <artifactId>java-ee-framework</artifactId>
     <version>1.0.0</version>
-    <type>Server</type>
+    <type>Framework</type>
     <scope>compile</scope>
 </dependency>
 ````

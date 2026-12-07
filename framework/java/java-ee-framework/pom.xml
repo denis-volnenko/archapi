@@ -4,7 +4,7 @@
     <groupId>ru.volnenko.archapi.framework.java</groupId>
     <artifactId>java-ee-framework</artifactId>
     <version>1.0.0</version>  
-    <packaging>Server</packaging>  
+    <packaging>Framework</packaging>
     <name>java-ee-framework</name>
     <description>java-ee-framework</description>
     <url>JavaEeFramework</url>
