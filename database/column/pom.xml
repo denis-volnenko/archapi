@@ -13,7 +13,7 @@
         </developer> 
     </developers>  
     <modules> 
-        <module>accepted-column</module>
+        <module>accepted-column</module>  
         <module>account-id-column</module>  
         <module>address-column</module>  
         <module>age-column</module>  
@@ -98,9 +98,9 @@
         <module>organization-column</module>  
         <module>owner-column</module>  
         <module>owner-id-column</module>  
-        <module>password-column</module>
-        <module>path-column</module>
-        <module>percent-column</module>
+        <module>password-column</module>  
+        <module>path-column</module>  
+        <module>percent-column</module>  
         <module>phone-column</module>  
         <module>picture-column</module>  
         <module>pid-column</module>  
@@ -115,9 +115,9 @@
         <module>removed-column</module>  
         <module>result-column</module>  
         <module>role-column</module>  
-        <module>school-column</module>
+        <module>school-column</module>  
         <module>second-column</module>  
-        <module>seria-column</module>
+        <module>seria-column</module>  
         <module>shop-column</module>  
         <module>short-name-column</module>  
         <module>size-column</module>  
@@ -151,8 +151,8 @@
         <module>work-phone-column</module>  
         <module>work-place-column</module>  
         <module>worker-column</module>  
-        <module>year-column</module> 
-        <module>zip-code-column</module>  
+        <module>year-column</module>  
+        <module>zip-code-column</module> 
     </modules>  
     <build> 
         <plugins> 

@@ -13,7 +13,7 @@
         </developer> 
     </developers>  
     <modules> 
-        <module>arcgocd-server</module> 
+        <module>arcgocd-server</module>  
         <module>jenkins-server</module> 
     </modules>  
     <build> 
