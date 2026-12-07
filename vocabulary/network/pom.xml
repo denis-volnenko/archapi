@@ -11,7 +11,10 @@
             <name>Denis Volnenko</name>  
             <email>denis@volnenko.ru</email> 
         </developer> 
-    </developers>  
+    </developers>
+    <modules>
+        <module>dns-vocabulary</module>
+    </modules>
     <build> 
         <plugins> 
             <plugin> 
