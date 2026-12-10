@@ -17,6 +17,9 @@
 
 ## Бэклог
 
+- Создай модуль sql-tag в модуле tag аналогично другим модулям.
+- Создай модуль nosql-tag в модуле tag аналогично другим модулям.
+
 ## Готово
 
 + Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 5», url JavaEe5Framework, mvn clean install — BUILD SUCCESS.
