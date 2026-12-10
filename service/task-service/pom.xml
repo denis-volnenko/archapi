@@ -18,7 +18,14 @@
     <properties>
         <archapi.version>1.0.0</archapi.version>
     </properties>  
-    <dependencies> 
+    <dependencies>
+        <dependency>
+            <groupId>ru.volnenko.archapi.tag</groupId>
+            <artifactId>java-tag</artifactId>
+            <version>1.0.0</version>
+            <type>Tag</type>
+            <scope>compile</scope>
+        </dependency>
         <dependency> 
             <groupId>ru.volnenko.archapi.database.service</groupId>  
             <artifactId>task-database</artifactId>  
