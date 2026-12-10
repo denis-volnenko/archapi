@@ -17,7 +17,8 @@
         <module>service</module>  
         <module>language</module>  
         <module>server</module>  
-        <module>framework</module>  
+        <module>tag</module>
+        <module>framework</module>
         <module>vocabulary</module> 
     </modules>  
     <build> 
