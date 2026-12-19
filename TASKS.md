@@ -17,9 +17,6 @@
 
 ## Бэклог
 
-- Создай модуль sql-tag в модуле tag аналогично другим модулям.
-- Создай модуль nosql-tag в модуле tag аналогично другим модулям.
-
 ## Готово
 
 + Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 5», url JavaEe5Framework, mvn clean install — BUILD SUCCESS.
@@ -78,3 +75,5 @@
 + Создай модуль wan-vocabulary в модуле vocabulary/network аналогично другим модулям. — создан модуль vocabulary/network/wan-vocabulary, добавлен в vocabulary/network/pom.xml, description «Глобальная сеть», url WanVocabulary, mvn clean install — BUILD SUCCESS.
 + Создай модуль lan-vocabulary в модуле vocabulary/network аналогично другим модулям. — создан модуль vocabulary/network/lan-vocabulary, добавлен в vocabulary/network/pom.xml, description «Локальная сеть», url LanVocabulary, mvn clean install — BUILD SUCCESS.
 + Создай модуль rdbms-vocabulary в модуле vocabulary/database аналогично другим модулям. — создан модуль vocabulary/database/rdbms-vocabulary, добавлен в vocabulary/database/pom.xml, description «Реляционная СУБД», url RdbmsVocabulary, mvn clean install — BUILD SUCCESS.
++ Создай модуль sql-tag в модуле tag аналогично другим модулям. — создан модуль tag/sql-tag, добавлен в tag/pom.xml, description «Тег SQL», url SqlTag, mvn clean install — BUILD SUCCESS, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован.
++ Создай модуль nosql-tag в модуле tag аналогично другим модулям. — создан модуль tag/nosql-tag, добавлен в tag/pom.xml, description «Тег NoSQL», url NosqlTag, mvn clean install — BUILD SUCCESS, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован.
