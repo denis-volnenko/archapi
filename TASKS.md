@@ -17,26 +17,6 @@
 
 ## Бэклог
 
-- Создай модуль liquibase-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль gradle-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль flyway-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль sonarqube-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль ansible-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль git-tool в модуле tool аналогично другим модулям.
-
-- Создай модуль plantuml-tool в модуле tool аналогично другим модулям.
-
-- Добавить всем модулям service зависимость от liquibase-tool.
-
-- Добавить всем модулям service зависимость от git-tool.
-
-- Создай модуль sonarqube-server в модуле server/cicd аналогично другим модулям.
-
 ## Готово
 
 + Создай модуль java-ee-5-framework в модуле framework/java аналогично другим модулям. — создан модуль framework/java/java-ee-5-framework, добавлен в framework/java/pom.xml, description «Фреймворк Java EE 5», url JavaEe5Framework, mvn clean install — BUILD SUCCESS.
@@ -97,3 +77,15 @@
 + Создай модуль rdbms-vocabulary в модуле vocabulary/database аналогично другим модулям. — создан модуль vocabulary/database/rdbms-vocabulary, добавлен в vocabulary/database/pom.xml, description «Реляционная СУБД», url RdbmsVocabulary, mvn clean install — BUILD SUCCESS.
 + Создай модуль sql-tag в модуле tag аналогично другим модулям. — создан модуль tag/sql-tag, добавлен в tag/pom.xml, description «Тег SQL», url SqlTag, mvn clean install — BUILD SUCCESS, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован.
 + Создай модуль nosql-tag в модуле tag аналогично другим модулям. — создан модуль tag/nosql-tag, добавлен в tag/pom.xml, description «Тег NoSQL», url NosqlTag, mvn clean install — BUILD SUCCESS, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован.
+
++ Создай модуль liquibase-tool в модуле tool аналогично другим модулям. — модуль tool/liquibase-tool (description «Инструмент Liquibase», url LiquibaseTool) зарегистрирован в tool/pom.xml, mvn clean install — BUILD SUCCESS.
++ Создай модуль gradle-tool в модуле tool аналогично другим модулям. — модуль tool/gradle-tool (description «Инструмент Gradle», url GradleTool) добавлен в tool/pom.xml, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль flyway-tool в модуле tool аналогично другим модулям. — модуль tool/flyway-tool (description «Инструмент Flyway», url FlywayTool) добавлен в tool/pom.xml, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль sonarqube-tool в модуле tool аналогично другим модулям. — создан модуль tool/sonarqube-tool, добавлен в tool/pom.xml, description «Инструмент SonarQube», url SonarqubeTool, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль ansible-tool в модуле tool аналогично другим модулям. — создан модуль tool/ansible-tool, добавлен в tool/pom.xml, description «Инструмент Ansible», url AnsibleTool, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль git-tool в модуле tool аналогично другим модулям. — создан модуль tool/git-tool, добавлен в tool/pom.xml, description «Инструмент Git», url GitTool, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль plantuml-tool в модуле tool аналогично другим модулям. — создан модуль tool/plantuml-tool, добавлен в tool/pom.xml, description «Инструмент PlantUML», url PlantumlTool, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Добавить всем модулям service зависимость от liquibase-tool. — во все 16 pom.xml модулей service добавлена зависимость ru.volnenko.archapi.tool:liquibase-tool (type Tool), mvn clean install — BUILD SUCCESS.
++ Добавить всем модулям service зависимость от git-tool. — во все 16 pom.xml модулей service добавлена зависимость ru.volnenko.archapi.tool:git-tool (type Tool), mvn clean install — BUILD SUCCESS.
++ Создай модуль sonarqube-server в модуле server/cicd аналогично другим модулям. — создан модуль server/cicd/sonarqube-server, добавлен в server/cicd/pom.xml, description «Сервер SonarQube», url SonarqubeServer, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.
++ Создай модуль postfix-server в модуле server/mail аналогично другим модулям. — создан модуль server/mail/postfix-server, добавлен в server/mail/pom.xml, description «Сервер Postfix», url PostfixServer, mvn archapi-asciidoc:generate — AGENTS.md сгенерирован, mvn clean install — BUILD SUCCESS.

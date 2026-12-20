@@ -30,6 +30,20 @@
             <type>Framework</type>  
             <scope>compile</scope> 
         </dependency> 
+        <dependency>
+            <groupId>ru.volnenko.archapi.tool</groupId>
+            <artifactId>git-tool</artifactId>
+            <version>1.0.0</version>
+            <type>Tool</type>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>ru.volnenko.archapi.tool</groupId>
+            <artifactId>liquibase-tool</artifactId>
+            <version>1.0.0</version>
+            <type>Tool</type>
+            <scope>compile</scope>
+        </dependency>
     </dependencies>  
     <properties>
         <archapi.version>1.0.0</archapi.version>

@@ -15,6 +15,7 @@
     <modules> 
         <module>arcgocd-server</module>  
         <module>jenkins-server</module> 
+        <module>sonarqube-server</module>
     </modules>  
     <build> 
         <plugins> 

@@ -1,0 +1,55 @@
+# postfix-server
+
+## Project info
+
+- **name**: postfix-server
+- **description**: Сервер Postfix
+- **url**: PostfixServer
+
+## Project coordinates
+
+- **groupId**: `ru.volnenko.archapi.server.mail`
+- **artifactId**: `postfix-server`
+- **version**: `1.0.0`
+- **packaging**: `Server`
+
+## Technology stack
+
+- **Java 8**
+- **Maven 3**
+- **ArchApi**
+- **AsciiDoc**
+- **MarkDown**
+- **PlantUML**
+
+## Maven dependency
+
+````
+<dependency>
+    <groupId>ru.volnenko.archapi.server.mail</groupId>
+    <artifactId>postfix-server</artifactId>
+    <version>1.0.0</version>
+    <type>Server</type>
+    <scope>compile</scope>
+</dependency>
+````
+
+## Maven commands
+
+### build maven project
+
+````
+mvn clean install
+````
+
+### reformat maven project
+
+````
+mvn archapi-asciidoc:reformat -f pom.xml
+````
+
+### refresh generated archdoc
+
+````
+mvn archapi-asciidoc:generate -f pom.xml
+````

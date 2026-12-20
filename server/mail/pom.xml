@@ -14,8 +14,9 @@
     </developers>  
     <modules> 
         <module>imap-server</module>  
-        <module>pop-server</module>  
-        <module>smtp-server</module> 
+        <module>pop-server</module>
+        <module>postfix-server</module>
+        <module>smtp-server</module>
     </modules>  
     <build> 
         <plugins> 

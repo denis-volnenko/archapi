@@ -13,8 +13,14 @@
         </developer> 
     </developers>  
     <modules>
+        <module>ansible-tool</module>
+        <module>flyway-tool</module>
+        <module>git-tool</module>
+        <module>gradle-tool</module>
         <module>liquibase-tool</module>
         <module>maven-tool</module>
+        <module>plantuml-tool</module>
+        <module>sonarqube-tool</module>
     </modules>
     <build> 
         <plugins> 
