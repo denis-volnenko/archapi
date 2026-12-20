@@ -1,17 +1,17 @@
-# java-tag
+# maven-tool
 
 ## Project info
 
-- **name**: java-tag
-- **description**: java-tag
-- **url**: JavaTag
+- **name**: maven-tool
+- **description**: maven-tool
+- **url**: MavenTool
 
 ## Project coordinates
 
-- **groupId**: `ru.volnenko.archapi.tag`
-- **artifactId**: `java-tag`
+- **groupId**: `ru.volnenko.archapi.tool`
+- **artifactId**: `maven-tool`
 - **version**: `1.0.0`
-- **packaging**: `Tag`
+- **packaging**: `Tool`
 
 ## Technology stack
 
@@ -26,10 +26,10 @@
 
 ````
 <dependency>
-    <groupId>ru.volnenko.archapi.tag</groupId>
-    <artifactId>java-tag</artifactId>
+    <groupId>ru.volnenko.archapi.tool</groupId>
+    <artifactId>maven-tool</artifactId>
     <version>1.0.0</version>
-    <type>Tag</type>
+    <type>Tool</type>
     <scope>compile</scope>
 </dependency>
 ````

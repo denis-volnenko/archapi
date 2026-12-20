@@ -13,6 +13,7 @@
         </developer> 
     </developers>  
     <modules>
+        <module>liquibase-tool</module>
         <module>maven-tool</module>
     </modules>
     <build> 
